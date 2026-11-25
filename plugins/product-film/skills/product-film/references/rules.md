@@ -178,6 +178,12 @@
 - **Deliver standard-range video, converted and tagged, from an approved candidate.**
   Masters encoded straight from JPEG frames were full range, which some players show
   with crushed blacks and clipped whites. Check the pixels and all four colour tags.
+- **Record a recorded AI reply again when its prompt, parser or call settings change.** A
+  product fix changed the prompt, and the old reply's heading would no longer have come
+  out.
+- **Check that every feature the film shows is available to the audience and plan the
+  launch copy names, by reading each flag's rules.** A film can show a feature still
+  limited to the team.
 - **Gate the sound of every encode, web copies included.** A small copy with re-encoded
   sound peaked at +0.8 dBTP while its master was at -2.9.
 

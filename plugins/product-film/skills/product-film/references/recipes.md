@@ -445,6 +445,11 @@ product pictures. Follow `references/rebuild-on-a-teammates-cut.md`.
    converting, the converted files are new bytes: Claude runs the gates on them and you
    watch and approve them. Claude says which platform each file is for and restates every
    open release gate. Publishing is a separate approval.
+8. "Write the launch posts and make the thumbnails." Claude checks that every feature
+   the film shows is available to the audience and plan the copy names, writes captions and a first comment
+   per platform from the film's own claims, says which file goes where, and makes a
+   16:9 thumbnail and 9:16 and 4:5 covers in the brand's thumbnail style. You send them
+   to the team; posting is their step, after your go.
 
 ## Short replies that move things along
 

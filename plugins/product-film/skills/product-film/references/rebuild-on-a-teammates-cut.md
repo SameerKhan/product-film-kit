@@ -22,9 +22,11 @@ it failing on a planted defect (`qa-gates.md`) before trusting it.
 - **Their headlines are new copy until the owner approves them.** Every line goes through
   the claims check like any other: it is on the landing page, or it gets a dated,
   owner-approved entry in the copy list (`copy-and-claims.md`). Two of their lines were
-  in neither and were still open questions for the owner when the files were handed
-  over. That is a third disclosed gap: a line with no approval fails the claims gate, so
-  the owner approves it in writing or it comes out before the film is published.
+  in neither and were still open questions for the owner when the first files were
+  handed over. A line with no approval fails the claims gate, so the owner approves it in
+  writing or it comes out before the film is published. Here each line was checked
+  against the product's code: one stood, and the other said "posts" where the feature
+  makes designs, so its wording changed. The owner then approved both.
 - **Rebuild every product picture.** Their product screens were redrawn in the motion tool
   ("UI rebuilt at 1.6 to 2x"). Redrawn screens showed a control the product does not have
   (a spelling check). Every picture in the new film is a recording or an export from the
@@ -118,10 +120,13 @@ feature really made from the film's photos were not good enough to post.
 - **The words must be the feature's real words too.** In this production the layouts were
   the product's real output, but the words on them came from a fixed test reply, because
   the AI text step was not run live. The review page said so in plain words and the owner
-  was told when the files were handed over. That is a disclosed gap, not a pass: before
-  such a film is published, record one real response for the exact approved input inside
-  the spend limit (`rework-after-feedback.md`, section 2), rebuild the scene from it, and
-  gate it again.
+  was told when the files were handed over. That was a disclosed gap, not a pass. Before
+  the film was approved, one real response was recorded for the exact approved input
+  inside the spend limit (`rework-after-feedback.md`, section 2) and the scene was
+  rebuilt from it and gated again. The old reply would no longer have come out of the
+  product: the prompt had changed since it was recorded, and its small heading was a
+  phrase the new rules throw away. Record the reply again whenever the feature's prompt
+  changes.
 
 ## 5. The post a scene ends on must be one a brand would share
 
@@ -146,9 +151,12 @@ What made round 3 work:
   production cut a corner here: the two layouts were written as files in the product's
   own design format, opened in the product, given their photo with the product's own
   Replace control and exported by the product. The owner was told exactly that. Opening a
-  file proves the product can render the design, not that a customer can build it. Treat
-  that as a disclosed gap, not a pass: before the film is published, rebuild each such
-  post with real steps in the editor, export it, and gate the scene again.
+  file proves the product can render the design, not that a customer can build it. That
+  was a disclosed gap, not a pass. Before the film was approved, each post was rebuilt
+  with real steps in the editor: a blank page, the background colour, a circle shape, the
+  photo frame with the photo uploaded through Replace, then every text box typed and
+  styled through the font menu, size box, colour picker and the position and size boxes.
+  The result matched the approved layout, and that version is in the film.
 - **Size the frame to the cut-out's own shape.** A frame with a different aspect cropped
   the head.
 - **Before and after share one framing.** The product re-fits a cut-out, so the raw photo
@@ -250,7 +258,9 @@ passed.
   wrong contrast: crushed blacks and clipped whites. Convert the pixels from full to
   limited range in the encode (8-bit 4:2:0, fast start, sound copied untouched). Then verify
   the pixels and all four tags, because both can be wrong on their own: the luma of a
-  pure white frame reads 235 in 8-bit video, not 255; range reads limited; and matrix, primaries and
+  pure white area reads about 235 in 8-bit video, not 255 (measure a flat area:
+  sharpening overshoot on text edges pushes the frame's maximum to about 240, which is
+  fine); range reads limited; and matrix, primaries and
   transfer all read BT.709. In one encoder version the primaries and transfer options
   were silently not written when they followed a scale filter; setting them in the
   filter chain or with a bitstream filter worked. Compare frames from a dark, a bright
@@ -269,7 +279,54 @@ passed.
 - **Keep the last approved version as a fallback,** and move old drafts to the trash
   rather than deleting them.
 
-## 11. Tooling traps from this production
+## 11. Closing the gaps, then the launch
+
+The kit's own review found three gaps in the film the team had approved (sections 1, 4
+and 5 tell them). The owner asked for all three to be closed before the film was posted
+or published as an example. What that round taught:
+
+- **A recorded AI reply goes stale when the feature changes.** A product fix had changed
+  the feature's prompt after the reply was recorded, and the new parser threw away the
+  old reply's small heading. Before reusing a reply, diff everything that shapes it
+  between the recording's commit and today: the prompt, the parser and the call settings
+  (model, temperature, token limit). If any changed, record one new reply with the
+  current versions, under a lock that allows one call, and keep the raw reply, the
+  model, the cost and the commit with it.
+- **Building a design by hand can be scripted through the real controls.** Start from a
+  blank page and add elements bottom to top, so the layer order comes out right. Set
+  exact positions and sizes in the editor's own position and size boxes, not by
+  dragging. Pick fonts from its font menu and colours with its colour picker, and upload
+  the photo through its Replace control. Never write the editor's state directly. Export
+  it, then compare it side by side with the approved layout before it replaces anything.
+  Here each post took about a minute and matched the approved layout closely.
+- **Refresh everything the harness serves when you move to a newer build.** The editor
+  build, the template library and the template-photo index all changed. Rebuild the
+  index from the new build's own file list and keep the old one. Tie the build to what
+  is live with the release record (section 4); here the site served the editor under a
+  content-hashed name, so fetching it and matching the hash was a second check.
+- **Check each claim against what the product does.** The copy still comes from the
+  landing page or a dated owner approval (`copy-and-claims.md`); the code tells you
+  whether the claim is true. The spreadsheet feature takes up to 200 rows and makes
+  designs, not posts, so "200 posts" became "200 designs" before the owner approved it.
+  A line can be true in spirit and still claim the wrong thing.
+- **Before writing launch copy, check that everything the film shows is available to the
+  audience the copy names.** Read each feature flag's production rules, not only whether
+  it is on: a rule can target the team, a cohort or a plan. Here every rule was
+  unconditional, which matched "included on every plan". If a feature is limited to some
+  plans, the copy keeps that qualifier. Then follow the copy's link and read the plan
+  claim on the live pricing page.
+- **Launch copy uses only the film's own claims.** Write it per platform (a short hook,
+  the feature list as the film shows it, the plan line, one link) with a first comment
+  for each, and say which video file goes to which platform.
+- **Thumbnails follow the brand's own pattern, with the product as the subject.** Look at
+  the brand's recent thumbnails first. Here that meant a short "Meet ..." title with one
+  orange word and the logo mark in a corner. The one change: show the product's real
+  output large where a person would usually stand, so the viewer sees what they get.
+  Check every thumbnail at about 250 px wide. On a 9:16 cover, keep the title inside the
+  area the platform's profile grid shows; check its current preview, since grids differ
+  by platform and change (one moved from 1:1 to 4:5 to 3:4).
+
+## 12. Tooling traps from this production
 
 - **A watcher's test must first prove the planted process exists.** A cleanup test
   "passed" while a local web server it had started stayed up for over an hour; the search

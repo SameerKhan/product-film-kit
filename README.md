@@ -38,6 +38,34 @@ music. Every product screen is a real render of the shipped app with demo data; 
 its brand, footage and the customer logos in it are not covered by this repo's MIT
 licence.
 
+
+### A second example: a feature launch film
+
+![Storyboard of the second example film](media/example-designs-launch-storyboard.jpg)
+
+**[Watch the second example (60 s, 1280x720, MP4, 4.7 MB)](media/example-designs-launch-720p.mp4)**
+· [poster frame](media/example-designs-launch-poster.png)
+
+The launch film for Social Champ's design editor, version 14 of the production described
+in [Rebuilding a film on a teammate's cut](plugins/product-film/skills/product-film/references/rebuild-on-a-teammates-cut.md).
+A designer's own 60 s cut gave it its structure; every picture was then rebuilt from real
+recordings and exports of the product, shown large on simple cards. It was made in four
+formats (16:9, 9:16, 4:5, 1:1); the 16:9 is shown here.
+
+An earlier cut fell short of the standard this kit sets in three places, and the page
+above tells how each was closed before this version was approved: the words on the
+three posts in "Turn it into a design" are one real reply from the feature, recorded
+again when its prompt changed; the two posts that end "Lose the background" and
+"Retouch portraits" were built by hand in the editor; and the two headlines taken from
+the designer's cut were checked against the product and approved.
+
+The people in it are AI-generated photos from the product's own template library, and
+the names on the posts (such as Maya Ortiz) are made up.
+
+Like the first example, the film is Social Champ's own and is shown with its owner's
+permission: its brand, footage, photos and music are not covered by this repo's MIT
+licence and may not be reused.
+
 ## Never made a video before?
 
 **[Start here: your first launch film, explained very simply](plugins/product-film/skills/product-film/references/first-film-for-beginners.md)**.
@@ -275,5 +303,5 @@ runs it too). A new rule must say which failure it prevents.
 
 ## Licence
 
-MIT for this kit. Music, sound effects, logos and the example film have their own
+MIT for this kit. Music, sound effects, logos and the example films have their own
 licences and owners: keep a record of each, and read the licence itself, not a summary.

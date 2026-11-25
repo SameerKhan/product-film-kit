@@ -2,6 +2,23 @@
 
 Plugin versions live in `plugins/product-film/.claude-plugin/plugin.json`.
 
+## 1.9.2 (2026-11-25)
+
+- `media/`: a second example film, the approved 60 s feature launch film the 1.9.0 page
+  came from (720p, poster, storyboard sheet). Its brand, footage, photos and music are not
+  MIT. `.gitignore` now lets example videos in `media/` be committed, which also restores
+  the first example's video link.
+- `rebuild-on-a-teammates-cut.md` and README: the three disclosed gaps are now told as
+  closed, with how: a real AI reply recorded again after the prompt changed, ending posts
+  rebuilt by hand in the editor, and headlines checked against the product and approved.
+- `rebuild-on-a-teammates-cut.md`: new section 11, closing the gaps and the launch: a
+  recorded AI reply goes stale when the feature changes, building a design by hand through
+  the real controls, refreshing what the harness serves for a newer build, claims checked
+  against code, feature flags read for the audience the copy names, launch copy per platform, and
+  thumbnails in the brand's own pattern with the product as the subject. Section 10's
+  white-level check now measures a flat area.
+- `recipes.md`: recipe M step 8, launch posts and thumbnails. `rules.md`: two rules.
+
 ## 1.9.1 (2026-11-16)
 
 - `rebuild-on-a-teammates-cut.md`, recipe M and `rules.md`, after a three-model review of
