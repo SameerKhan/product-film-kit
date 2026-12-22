@@ -20,34 +20,29 @@ FF = ['ffmpeg', '-v', 'error', '-nostdin', '-protocol_whitelist', 'file,pipe']
 
 def probe(path):
     out = subprocess.run(['ffprobe', '-v', 'error', '-protocol_whitelist', 'file,pipe', '-select_streams', 'v:0',
-                          '-show_entries', 'stream=width,height,avg_frame_rate', '-of', 'default=nw=1', path],
+                          '-show_entries', 'stream=width,height,avg_frame_rate,duration', '-of', 'default=nw=1', path],
                          capture_output=True, text=True, check=True).stdout
     v = dict(l.split('=', 1) for l in out.split())
     a, b = v['avg_frame_rate'].split('/')
-    return int(v['width']), int(v['height']), float(a) / float(b)
+    return int(v['width']), int(v['height']), float(a) / float(b), float(v['duration']) if v.get('duration', 'N/A') != 'N/A' else None
 
 
 def differences(path, w, h):
     """Mean absolute difference between each frame and the one before it."""
     H = max(2, round(480 * h / w))
     size = 480 * H
-    log = tempfile.TemporaryFile()
-    p = subprocess.Popen(FF + ['-xerror', '-err_detect', 'explode', '-i', path, '-map', '0:v:0', '-vf',
-                               f'scale=480:{H}:flags=area,format=gray,tblend=all_mode=difference',
-                               '-fps_mode', 'passthrough', '-pix_fmt', 'gray', '-f', 'rawvideo', '-'],
-                         stdout=subprocess.PIPE, stderr=log)
     out = []
-    while True:
-        frame = p.stdout.read(size)
-        if len(frame) < size:
-            break
-        out.append(sum(frame) / size)
-    code = p.wait()
-    log.seek(0)
-    said = log.read().decode(errors='replace').strip()
-    log.close()
+    with tempfile.TemporaryFile() as log:
+        with subprocess.Popen(FF + ['-xerror', '-err_detect', 'explode', '-i', path, '-map', '0:v:0', '-vf',
+                                    f'scale=480:{H}:flags=area,format=gray,tblend=all_mode=difference',
+                                    '-fps_mode', 'passthrough', '-pix_fmt', 'gray', '-f', 'rawvideo', '-'],
+                              stdout=subprocess.PIPE, stderr=log) as p:
+            while len(frame := p.stdout.read(size)) == size:
+                out.append(sum(frame) / size)
+        log.seek(0)
+        said = log.read().decode(errors='replace').strip()
     # a cut-off file can end early with exit code 0: ffmpeg then only says so on stderr
-    if code or frame or said:
+    if p.returncode or frame or said:
         raise ValueError('ffmpeg could not decode the whole film' + (': ' + said.splitlines()[0] if said else ''))
     return out
 
@@ -62,10 +57,13 @@ def longest(diffs, floor):
 
 
 def check(path, floor, limit):
-    w, h, fps = probe(path)
+    w, h, fps, length = probe(path)
     d = differences(path, w, h)
     if not d:
         raise ValueError('fewer than two frames')
+    # a file cut exactly between two frames gives no error at all, only a short film
+    if length and (len(d) + 1.5) / fps < length - 1 / fps:
+        raise ValueError(f'only {(len(d) + 1) / fps:.2f} s of {length:.2f} s could be read')
     n, at = longest(d, floor)
     ok = n <= limit
     print(f'{len(d) + 1} frames at {fps:g} fps')
@@ -78,7 +76,7 @@ def check(path, floor, limit):
 
 def selftest():
     """A moving clip must pass; the same clip with a planted 20-frame freeze must fail,
-    and a damaged copy must be refused."""
+    and copies cut short must be refused."""
     with tempfile.TemporaryDirectory() as t:
         res = []
         for name, vf in (('moving', 'null'), ('frozen', 'tpad=stop_mode=clone:stop=20')):
@@ -89,14 +87,21 @@ def selftest():
             res.append(check(f, .05, 6))
         cut = os.path.join(t, 'cut.mp4')
         subprocess.run(FF + ['-i', f, '-c', 'copy', '-movflags', '+faststart', '-y', cut], check=True)
-        os.truncate(cut, os.path.getsize(cut) // 2)
-        try:
-            check(cut, .05, 6)
-            res.append('accepted')
-        except (ValueError, subprocess.CalledProcessError) as e:
-            print(f'[damaged] refused: {e}')
-            res.append('refused')
-        ok = res == [True, False, 'refused']
+        packets = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'packet=pos,size', '-of', 'csv=p=0', cut],
+                                 capture_output=True, text=True, check=True).stdout.split()
+        ends = sorted(sum(map(int, x.strip(',').split(','))) for x in packets)
+        with open(cut, 'rb') as c:
+            whole = c.read()
+        for name, end in (('cut inside a frame', ends[30] - 9), ('cut between frames', ends[30])):
+            with open(cut, 'wb') as c:
+                c.write(whole[:end])
+            try:
+                check(cut, .05, 6)
+                res.append('accepted')
+            except (ValueError, subprocess.CalledProcessError) as e:
+                print(f'[{name}] refused: {e}')
+                res.append('refused')
+        ok = res == [True, False, 'refused', 'refused']
         print('SELFTEST ' + ('PASS' if ok else 'FAIL'))
         return ok
 

@@ -134,7 +134,7 @@ The example is a made-up feature, automatic reminders for unpaid invoices:
 | 0 to 3 | 0 to 90 | the everyday problem, already happening in frame 0; it piles up | Still chasing? | they recognise it |
 | 3 to 5 | 90 to 150 | the highlight fills the frame, the name lands, one springy pop | Auto reminders | what it is |
 | 5 to 9 | 150 to 270 | the real setting, very large; its last words are typed | Set it once. | how little work it is |
-| 9 to 14 | 270 to 420 | the setting becomes the client's phone, the reminder arrives, the client opens it, the music stops for a breath | Skip the follow-ups. | the result, readable on mute |
+| 9 to 14 | 270 to 420 | the setting becomes the client's phone, the reminder arrives, the client answers "Paid", the music stops for a breath | Skip the follow-ups. | the result, readable on mute |
 | 14 to 18 | 420 to 540 | the real number, one camera push | Watch it work | proof |
 | 18 to 22 | 540 to 660 | the offer with its limit inside it, the button is pressed on the last hit | Free for your first 5 clients / Start free | what to do now |
 

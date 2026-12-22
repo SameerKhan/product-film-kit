@@ -90,7 +90,7 @@ One object carries the viewer from the first second to the button. In this made-
 it is the orange highlight: it marks the problem, fills the screen, lands in the real
 setting, marks the result and becomes the button.
 
-![Six frames of a made-up trailer: late invoices pile up, the name Auto reminders fills the screen, a setting is shown, the customer gets the message, 12 invoices are paid, and a Start free button.](media/readme-trailer-beats.png)
+![Six frames of a made-up trailer: late invoices pile up, the name Auto reminders fills the screen, a setting is shown, the client answers Paid, 12 invoices are paid, and a Start free button.](media/readme-trailer-beats.png)
 
 Four things made our own trailer work after six earlier versions were set aside:
 
