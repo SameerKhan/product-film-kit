@@ -14,7 +14,7 @@ agency and enterprise landing page: 50.4 s, 16:9 and 1:1, music only, no voiceov
 | v6 | "screens look pretty empty" | text-only scenes | clay-style illustrations, no text or UI |
 | v6 | "the logo gets mixed in the orange" | dark wordmark on brand orange | white wordmark on coloured scenes |
 | v6 | "client is on the next line" | width-based wrapping ("Still chasing client / approvals?") | phrase spans, nowrap |
-| v7 | "we don't need to say BETA", remove "Sample data" | owner waived both disclosures | waivers recorded, then enforced as forbidden strings |
+| v7 | "we don't need to say BETA", remove "Sample data" | owner waived both disclosures | both enforced as forbidden strings; "Sample data" is now banned in every film |
 | v7 | "Inbox supports more platforms" | inbox scene showed two channels | show the breadth the page claims |
 | v7 | a white-label line "is too much text" | a full page sentence | a narrower shortened line |
 | v8 | "screenshots are blurred, not crisp" | 1x captures scaled up for punch-ins | 2x state-sequence capture, zero-upscale and fidelity gates (style A) |
@@ -32,8 +32,8 @@ agency and enterprise landing page: 50.4 s, 16:9 and 1:1, music only, no voiceov
   name collided with real businesses, so it was renamed in the source before
   building; client workspace names were invented and web-checked.
 - Every gate passed on the final cut: -14.0 LUFS, -2.2 dBTP, music lifts 2.01,
-  1.16, 1.24 at the three turns, slide onsets 6.5 to 12.2 dB, "Sample data"
-  readable on every product frame, 0 old-name OCR hits.
+  1.16, 1.24 at the three turns, slide onsets 6.5 to 12.2 dB, 0 old-name
+  OCR hits.
 
 ## v8 and v9
 - v8 (54.3 s) went back to the app: every still recaptured at 2x as state

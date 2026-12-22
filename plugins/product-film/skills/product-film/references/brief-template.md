@@ -63,7 +63,7 @@ PUBLISHING: <not until I say so>
 | PROOF | earned after the payoff | "These 8 logos are cleared for the website: <files>." | logos nobody cleared |
 | STYLE | decides how features are introduced | "Problem-led story." | "Make it pop." |
 | MUSIC | the music decides the structure; licence matters | "Upbeat, 115 to 125 BPM, licence allows web and ads, no remixing needed." | a popular song you do not have rights to |
-| NEVER SHOW | becomes a forbidden-strings check on every frame | "No 'beta', no 'Sample data' chips, no real client names." | (left empty, then found in the review) |
+| NEVER SHOW | becomes a forbidden-strings check on every frame | "No 'beta', no real client names." ("Sample data" is always banned; no need to list it.) | (left empty, then found in the review) |
 | SCREENS COME FROM | real product only; AI-generated UI is never allowed | "Local build of our web app, branch prod, demo workspace." | "Generate some nice screens." |
 | WHO SIGNS OFF | decisions and approvals are recorded against a person | "Me." | (left empty) |
 
@@ -98,7 +98,7 @@ PROOF: the 8 customer logos cleared for the website (files in brand/logos)
 STYLE: problem-led story
 MUSIC: upbeat, around 123 BPM, licence allows web and ads
 
-NEVER SHOW: "beta", "Sample data", real customer names, prices
+NEVER SHOW: "beta", real customer names, prices
 BRAND: #FF6900, Bricolage Grotesque and DM Sans, logo at brand/wordmark.svg
 
 SCREENS COME FROM: a local build of the web app (repo at ../app, branch prod)

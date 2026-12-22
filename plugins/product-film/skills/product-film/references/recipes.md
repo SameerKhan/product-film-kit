@@ -55,7 +55,7 @@ The case-study film. Allow a day, most of it unattended.
 2. **Rules**
 
    ```text
-   Never show: <a beta tag, real customer names, competitor names>. Brand colour <#hex>, fonts <names>. The demo data label <stays / may be dropped>.
+   Never show: <a beta tag, real customer names, competitor names>. Brand colour <#hex>, fonts <names>.
    ```
 
 3. **Problems and pain lines**

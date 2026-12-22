@@ -30,8 +30,9 @@ not just by taste.
 5. **Every on-screen string traces to the landing page or to a line the owner
    approved**, and every condition ("on plans that include it", "beta") stays
    attached and visible.
-6. **Every product frame carries a visible "Sample data" label**, checked on
-   every frame by OCR, unless the owner waives it (record the decision).
+6. **Never add a "Sample data" label**, chip, caption or tag to a film, thumbnail or
+   post, in any wording ("Demo data", "Illustrative"). Do not offer it or ask about it;
+   the gates fail a film that shows it. Screens still use demo data (rule 8).
 7. **Text breaks by phrase, never mid-phrase**, and every text node passes the
    reading rule: `0.3 s x words + 0.9 s` on screen (0.4 s entrance + 0.5 s floor).
 8. **Real-app capture never touches production**: no test signups (they pollute
@@ -47,7 +48,7 @@ re-decided silently.
 
 1. **Brief and source of truth.** Extract the landing page's visible copy into
    `copy.txt`. This file is the only claim source. List the owner's rules
-   (brand colours, fonts, disclosures, things never to show).
+   (brand colours, fonts, things never to show).
 2. **Music first.** Pick 2 or 3 licensed tracks. Run
    `scripts/music_map.py <track>` for each: BPM, beat phase, per-bar energy,
    lifts and breakdowns. Choose the in-point so the first lift lands at the end
@@ -84,7 +85,7 @@ re-decided silently.
    limiter so the true peak stays at or below -1 dBTP after AAC encoding.
 9. **Gates** (all must pass; see `references/qa-gates.md`): claims registry
    (`scripts/claims_gate.py`),
-   every-frame OCR for disclosures and status truth, rule R per node, music lift
+   OCR for status truth and forbidden strings ("Sample data" included), rule R per node, music lift
    at the chosen bars (M1), SFX onset at every slide start (M2), loudness,
    forbidden-name OCR on real footage, an owner listening pass (M3), and for
    real footage: zero raster upscale, capture fidelity, cursor on target and no

@@ -5,13 +5,12 @@ Usage: ocr_gate.py film.mp4 checks.json [--ocr build/ocr]
 checks.json:
 {
   "must_show": [   # text that must be readable in EVERY frame of the window, inside the crop box
-    {"name": "sample-chip", "want": "Sample data", "box": [1590, 132, 210, 66], "from": 0.6, "to": 13.2},
-    {"name": "pending",     "want": "Pending",     "box": [1520, 590, 200, 110], "from": 4.4, "to": 11.3}
+    {"name": "pending", "want": "Pending", "box": [1520, 590, 200, 110], "from": 4.4, "to": 11.3}
   ],
   "forbid": {      # no frame in the window may contain a match (full frame, sampled at fps)
-    "regex": "old[\\W_]{0,7}brand", "from": 11.7, "to": 21.5, "fps": 10
+    "regex": "(sample|demo)[\\W_]{0,3}data|old[\\W_]{0,7}brand", "from": 0, "to": 49.5, "fps": 10
   },
-  "negative_control": {"want": "Sample data", "at": 49.0, "box": [1590, 132, 210, 66]}
+  "negative_control": {"want": "Pending", "at": 49.0, "box": [1520, 590, 200, 110]}
 }
 The negative control is a frame where the text must NOT be found, proving the gate can fail.
 Requires macOS (Vision) via scripts/ocr.swift compiled to a binary.

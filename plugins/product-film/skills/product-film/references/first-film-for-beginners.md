@@ -99,9 +99,9 @@ clicks through each scene and records it. It never signs up on your real website
 Three safety rules here, every time:
 - **Pretend names are checked.** Claude searches each made-up name on the web, so it is not
   a real business by accident.
-- **A small "Sample data" label** sits on every product picture, unless you say it may go
-  (Claude writes your decision down).
-- **A reader checks every frame** for real names and for that label.
+- **No "Sample data" label, ever.** The screens use pretend data, and the film does not
+  carry a label about it.
+- **A reader checks the frames** for real names and fails the film if that label appears.
 
 **What you do:** look at every still. Is any real customer name showing? Is anything
 broken? Say so. **A bug in your app is told to you, never painted over.**

@@ -141,9 +141,7 @@ thumbnail, an overlay that stays on during a before-and-after comparison.
 - **Never burn a review mark into a frame.** A "Proposed line, not approved" tag on the
   film forced a re-render as soon as the line was approved, and the owner ruled that such a
   mark must never appear, even if it means asking first. Ask in chat and list the open items
-  beside the cut.
-  This does not cover a real disclosure such as a "Sample data" label, which stays until the
-  owner waives it.
+  beside the cut. A "Sample data" label is banned the same way (rule 6 in `SKILL.md`).
 - **Use the track the owner named.** Remixed options built on the agent's own pick were
   thrown away when the owner asked why their track was not used. Audition alternatives only
   if asked.

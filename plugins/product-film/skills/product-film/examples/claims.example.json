@@ -2,7 +2,6 @@
   "approved": {
     "Still chasing": "owner, hook line",
     "client approvals?": "owner, hook line",
-    "Sample data": "system string",
     "Real app": "system string",
     "Discord (beta)": "page: Discord is in beta (shortened)",
     "Roles per workspace": "owner, shortened page line",
@@ -13,10 +12,11 @@
     "No account needed.",
     "Discord (beta)",
     "Book a demo",
-    "Start free",
-    "Sample data"
+    "Start free"
   ],
   "forbidden": [
+    "Sample data",
+    "Demo data",
     "can get things wrong",
     "Approved by your client"
   ],

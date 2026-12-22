@@ -22,10 +22,10 @@ The timings are from the case study (a 54 s agency hero film).
 > app, and cut it to an upbeat track. Square version too.
 
 **Claude does:** saves the page's visible text as `copy.txt`, the only claim source,
-and lists your rules: brand colours, fonts, disclosures, things never to show.
+and lists your rules: brand colours, fonts, things never to show.
 
 **You decide:** anything that must never appear (a beta tag, a customer name, a
-competitor), and whether the demo-data label stays on screen.
+competitor). A "Sample data" label is never added, so there is nothing to decide there.
 
 ## Step 2. Story (20 minutes, the most important step)
 

@@ -2,6 +2,14 @@
 
 Plugin versions live in `plugins/product-film/.claude-plugin/plugin.json`.
 
+## 1.9.3 (2026-12-22)
+
+- A "Sample data" label is now banned in every film, thumbnail and post. It was required
+  by default (rule 6) unless the owner waived it. The rule, gates, examples, recipes and
+  guides now say never to add it, and the example checks fail a film that shows it.
+  Screens still use demo data with checked fictional names. A film's own `claims.json`
+  and `checks.json` made from the old examples need the label moved to the forbidden list.
+
 ## 1.9.2 (2026-11-25)
 
 - `media/`: a second example film, the approved 60 s feature launch film the 1.9.0 page

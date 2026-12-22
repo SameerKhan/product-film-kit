@@ -23,7 +23,7 @@ It suits an audience that wants proof the product exists and works.
 - **Do the real action.** Show the real Approve click and the real Approved tab
   that follows, not a badge pasted on top.
 - **Reframe instead of retouching.** When a capture shows something the owner
-  does not want (a beta badge, a disclosure they waived), move the camera so it
+  does not want (a beta badge, the app's own "sample data" banner), move the camera so it
   is out of frame; never paint over product UI.
 
 ## B. Chapter style (the "intro video" cut)

@@ -29,7 +29,8 @@
    the capture with the network off. If the pinned Playwright wants a browser
    revision you do not have, use the installed Chrome (`channel: "chrome"`), which
    runs on a fresh temporary profile.
-5. **Shots**: dismiss onboarding modals; keep the app's own "sample data" banner;
+5. **Shots**: dismiss onboarding modals; if the app shows its own "sample data" banner,
+   dismiss it with the app's own control or frame the shot without it (never paint over it);
    draw a visible eased cursor; record 1080p video plus 2x stills in separate
    contexts; close the context before reading the video file.
 6. **State sequences for sharp motion**: for anything that must stay crisp under
@@ -37,7 +38,7 @@
    hover) with the region it changes, instead of a video. Pin-check the source
    before and after the run, write into a lock-guarded temp folder, and promote
    it atomically with a backup so an interrupted run never leaves half a set.
-7. **Edit**: cards tagged "Real app" and "Sample data"; 0.5 to 2 s windows chosen
+7. **Edit**: cards may be tagged "Real app", never "Sample data"; 0.5 to 2 s windows chosen
    from 2 fps contact sheets of each clip.
 
 `scripts/capture/harness.mjs` is a template of this harness. Put your app's live-mode

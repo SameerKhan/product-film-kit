@@ -13,10 +13,12 @@
 - **One hero move per film** (for example a spotlight lift of one card). Reusing it
   cheapens it.
 - **Promotional copy may drop negative caveats only when the owner decides**, and
-  only if what remains is still true. The same holds for disclosures such as a
-  "Sample data" chip or a "beta" tag: the default is to show them; the owner may
-  waive them, and the waiver is recorded with a date and then enforced as a
-  forbidden string so they cannot drift back in half-way.
+  only if what remains is still true. The same holds for a "beta" tag: the default
+  is to show it; the owner may waive it, and the waiver is recorded with a date and
+  then enforced as a forbidden string so it cannot drift back in half-way.
+- **Never add a "Sample data" label.** The owner had it removed from two films and
+  then banned it: it is ugly on marketing and nobody needs it. It is a forbidden string in
+  every film, with no owner question and no exception.
 - **Shorter lines must stay narrower, never broader.** "Approval emails from your
   domain" is a fair cut of "Supported approval and client emails from your verified
   domain"; "Emails from your domain" claims more than the page does.
@@ -73,8 +75,8 @@
 ## Visuals
 - **Never AI-generate product UI.** Real app or design-file exports only.
 - **Empty scenes get illustrations**: one consistent style, no text, no logos, no UI.
-- **Real footage**: short micro-interactions on beats; keep the app's honest demo
-  banner; tag cards "Real app" and "Sample data".
+- **Real footage**: short micro-interactions on beats; frame out the
+  app's own demo banner; cards may be tagged "Real app", never "Sample data".
 - **Crisp means captured sharp, not sharpened.** "The screenshots are blurred"
   came from upscaling 1x captures. Capture at 2x, cap the camera zoom so no
   raster exceeds 1.0x, and gate it on every frame. See `styles.md`.

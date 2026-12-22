@@ -5,7 +5,7 @@
 | Lint | composition contract, contrast | the renderer's own check (HyperFrames `check`) |
 | Claims | every visible string sourced; required items present; exact lists | `scripts/claims_gate.py` over the generated HTML |
 | R | reading time per text node | `scripts/reading_rule.py` |
-| Disclosure | "Sample data" readable in every product frame | `scripts/ocr_gate.py` (macOS Vision via `ocr.swift`) |
+| No sample label | "Sample data" appears nowhere: not in the composition text, not in any sampled frame from start to end | `scripts/claims_gate.py` (`forbidden`) and `scripts/ocr_gate.py` (`forbid`, macOS Vision via `ocr.swift`) |
 | Status truth | a Pending badge reads "Pending" in every frame of its scene | `scripts/ocr_gate.py` |
 | Forbidden names | no old or real-business name in any real-footage frame | `scripts/ocr_gate.py` (`forbid` in checks.json) |
 | Network | zero requests reached the network outside the local build | capture harness log |
