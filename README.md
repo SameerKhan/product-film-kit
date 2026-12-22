@@ -24,7 +24,9 @@ You do not need video software or editing skills.
 
 ## Start in three steps
 
-**1. Install it.** Open Claude Code and type:
+**1. Install it.** You need [Claude Code](https://claude.com/claude-code) and
+[a few free tools](#what-you-need). Make a folder for your film, open Claude Code in it and
+type these two lines, one at a time:
 
 ```text
 /plugin marketplace add SameerKhan/product-film-kit
@@ -37,12 +39,17 @@ A **20 second trailer** for one new feature:
 
 ```text
 /product-film Make a launch trailer.
-ONE SENTENCE: [what happens for the user]
-WHY THEY WOULD WANT IT: [the result they get]
-SCREENS: [folder with screenshots, or how to run the app with demo data]
-OFFER AND LIMITS: [exact words]
+PAGE: [link to the feature's page, or the lines you may use]
+ONE SENTENCE: [late invoices get a reminder without you writing it]
+WHY THEY WOULD WANT IT: [they get paid sooner]
+SCREENS: [folder with screenshots, or how to start the app with made-up data]
+OFFER AND LIMITS: [free for your first 5 clients]
+BUTTON: [Start free, example.com]
+NEVER SAY: [guaranteed, always]
 LOOK: white and [brand colour], [your website font], logo at [file]
-Show me the beat table, then build only the first 8 to 9 seconds, with sound, and stop.
+FORMATS: wide and tall
+Show me the scenes and their timing. Then build only the first 8 to 9 seconds, with
+sound, in both formats, and stop.
 ```
 
 A **50 second film** for your landing page:
@@ -54,8 +61,9 @@ Show each problem, then our real app solving it. Landscape and square.
 ```
 
 **3. Watch and answer.** Claude shows you a plan, then stills or a short sample, then the
-film. Say what you feel in your own words: "too fast", "the sound should move with the
-typing", "approved". Nothing is posted anywhere.
+film. Say what you feel in your own words: "too fast", or "the sound should move with the
+typing". When the sample is right, reply **"Good. Finish the film in the same look."** When
+the film is right, reply **"Approved."** Claude does not post it anywhere.
 
 > [!TIP]
 > Never made a video before? Read
@@ -88,8 +96,8 @@ Four things made our own trailer work after six earlier versions were set aside:
 
 - **Watch a short sample first.** Judge the look and sound in 9 seconds before anyone
   builds 20.
-- **Nothing freezes.** The version called "AI slop" stood still on about 1 frame in 5.
-- **Everything that moves has a sound**: typing, pops, sweeps, the press of the button.
+- **It keeps moving.** The version that looked machine made stood still on about 1 frame in 5.
+- **Actions have a sound**: typing, pops, sweeps, the press of the button.
 - **Keep it flat and big.** Two colours, one headline, one piece of the real product.
 
 [Read the full method, with prompts to copy](plugins/product-film/skills/product-film/references/launch-trailer.md).
@@ -102,7 +110,8 @@ Four things made our own trailer work after six earlier versions were set aside:
 | **[Agency page film](media/example-agency-hero-720p.mp4)** (54 s). Four problems agencies have, each solved in the real app. | **[Design editor launch](media/example-designs-launch-720p.mp4)** (60 s). A new feature shown through real posts made in it. |
 
 Both were made for [Social Champ](https://www.socialchamp.com). The product screens are real,
-with demo data. The story of how the first one went through twelve versions is in the
+with demo data. In the second, the people are AI-generated photos from the product's own
+templates and the names are made up. The story of how the first one went through twelve versions is in the
 [case study](plugins/product-film/skills/product-film/references/case-study.md).
 
 ## Who does what
@@ -111,21 +120,25 @@ with demo data. The story of how the first one went through twelve versions is i
 |---|---|---|
 | **Brief** | describe the product, the viewer and the offer | reads your page and asks what is missing |
 | **Plan** | cut anything untrue or boring | writes the scenes, timed to the beat |
-| **Screens** | check that no real customer shows | captures your real app offline, with demo data |
+| **Screens** | check that no real customer shows | captures your real app from a local copy, with demo data |
 | **Build** | watch the stills or the sample | animates and renders every format |
 | **Sound** | listen, choose a track | fits the music and puts sounds on the action |
-| **Checks** | nothing | runs scripts on the words, motion and sound, then fixes faults |
+| **Checks** | nothing | checks the words, motion and sound, then fixes faults |
 | **Approve** | watch every format, say yes or no | hands you the files; posting stays with you |
 
-You get the film in the formats you ask for, a cover image, smaller web versions, and the result of every check.
+You get the film in the formats you ask for, a cover image, smaller web versions, and a list of which checks ran and what they found.
 
 ## The promises it keeps
 
 - **Your real product.** Screens are never AI-generated.
 - **True words.** Every line comes from your page or from you, and limits stay next to the claim.
-- **No real customers.** Demo data only, and names are checked.
-- **Checked before you watch.** Words, reading time, sharpness, frozen frames, loudness and
-  timing. [See the checks](plugins/product-film/skills/product-film/references/qa-gates.md).
+- **No real customers.** Made-up data only, and names are searched for first.
+- **Your live site is left alone.** The app is filmed from a local copy with network requests
+  blocked or answered by test data. No test signups.
+- **Your approvals count.** If something you approved changes, delivery stops until you
+  approve it again. [How this works](plugins/product-film/skills/product-film/references/pipeline-ops.md).
+- **Checked before you watch.** Some checks are ready-made scripts, others are written for
+  your film, and Claude says which ones ran. [See the checks](plugins/product-film/skills/product-film/references/qa-gates.md).
 - **Nothing is published for you.** Posting is always your own step.
 
 ## What you need
@@ -135,11 +148,14 @@ You get the film in the formats you ask for, a cover image, smaller web versions
 | [Claude Code](https://claude.com/claude-code) | running the skill |
 | `ffmpeg`, Python 3.9 or newer, Node 22 | sound, checks and rendering |
 | [HyperFrames](https://github.com/heygen-com/hyperframes), or another tool that renders HTML to video | turning the film into MP4 |
-| Music you may use | licensed, or generated for the film |
+| Music you may use | licensed, or generated for the film (you bring the account) |
 
-On a Mac: `brew install ffmpeg node@22 python`. Claude can guide you through the rest.
-Helpful but optional: Playwright with Chrome (captures your app), and a Mac with `swiftc`
-(reads the text in every frame).
+On a Mac with [Homebrew](https://brew.sh), type `brew install ffmpeg node@22 python` in
+Terminal. Claude can guide you through the rest.
+
+Two more, depending on the film: Playwright with Chrome if Claude should capture your app (or
+supply screenshots yourself), and a Mac with `swiftc` for the check that reads the text in the
+frames. For a trailer's sound review, use a model that can hear audio, or listen yourself.
 
 ## Guides
 
@@ -185,9 +201,9 @@ at the top of the file. Claude runs them for you.
 | `music_map.py` | measures a track: tempo, beats, where it builds and drops |
 | `mix.py` | mixes music and sound effects and checks the result |
 | `stillness.py` | finds frozen stretches in a film |
-| `reading_rule.py` | checks every line is on screen long enough to read |
-| `claims_gate.py` | checks every on-screen string against the approved copy |
-| `ocr_gate.py` + `ocr.swift` | reads the frames to find required and forbidden text |
+| `reading_rule.py` | checks a list of lines and times for reading speed |
+| `claims_gate.py` | checks the text in the film's HTML against the approved copy |
+| `ocr_gate.py` + `ocr.swift` | reads sampled frames to find required and forbidden text (macOS) |
 | `rename.py` | swaps demo names in a copy of your app's source |
 | `fetch.sh` | downloads assets safely (https only, allowed hosts, hashed) |
 | `render.sh` | renders with a timeout and clean shutdown |
@@ -209,8 +225,8 @@ landing-page film. Most of your own time goes into watching and answering.
 
 **What if I do not like it?** Say so in your own words. That is how both example films got good.
 
-**Can I use the example films?** No. They, their music, photos and brand belong to Social
-Champ. The kit itself is free to use.
+**Can I reuse the example films?** No. They are shown with permission, and their music, photos,
+brand and customer logos have their own owners. The kit itself is free to use.
 
 ## Contributing
 
@@ -219,5 +235,7 @@ must say which failure it prevents.
 
 ## Licence
 
-[MIT](LICENSE) for the kit. The example films, their stills and the preview clip above are not
-covered by it. Music, sounds and logos you add keep their own licences: keep a record of each.
+[MIT](LICENSE) for the kit. The example films, their stills and the preview clip above, with
+the brand, footage, photos, music and customer logos in them, are not covered by it and may
+not be reused. Music, sounds and logos you add keep their own licences: read each one (some
+forbid cutting or remixing) and keep a record.

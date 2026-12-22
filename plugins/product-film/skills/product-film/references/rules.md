@@ -191,12 +191,12 @@
 
 ## Launch trailer (`launch-trailer.md`)
 - **Show the owner an 8 to 9 second sample with sound before building the film.** A version
-  that passed every check and scored 8.8 out of 10 was called "AI slop" after it was finished.
+  that passed every check and scored 8.8 out of 10 was still rejected as machine made.
 - **Measure stillness.** That version was frozen on about one frame in five, with a 68-frame
-  freeze. `scripts/stillness.py` fails a trailer with more than 6 unchanged frames in a row.
+  freeze. `scripts/stillness.py` fails a trailer whose picture repeats more than 6 times in a row.
 - **One object carries every scene change, and no container arrives empty.** The frames that
   looked machine made were an empty phone, an empty panel and a blank button between scenes.
-- **Every visible action has its sound, on its frame.** A finished track with three effects was
+- **Every visible action has its sound, on its frame;** headlines arrive silently. A finished track with three effects was
   heard as music laid over a video.
 - **The film ends once**, on the button press. A flourish before it sounded like two endings.
 - **A pause in the music keeps its tail.** Digital silence sounded like a fault.

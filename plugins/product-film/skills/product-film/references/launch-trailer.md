@@ -7,16 +7,19 @@ not a product tour.
 
 It comes from one production: a 22 second trailer for a new feature of a social media
 tool. Six earlier versions were set aside. The sixth passed every scripted check and scored 8.8
-out of 10 with a reviewing model, and the owner said it "kind of looks like an AI slop". The
-seventh kept the same facts and changed the look, the motion and the sound; the owner's
-words were "this is really good". This page is what changed.
+out of 10 with a reviewing model, and its owner still found it machine made. The seventh kept
+the same facts, changed the look, the motion and the sound, and was approved. This page is
+what changed.
 
 Use the longer styles in `styles.md` when the viewer needs a problem explained or several
 features shown. A trailer has room for one idea.
 
 **Where this page differs from the rest of the kit, this page wins for a trailer:** the
 picture is sampled before the music is chosen, music is generated to fit, every visible
-action has a sound, and screens may be enlarged up to 1.6 times (section 4).
+action has a sound while headlines arrive silently (so the "accent at every slide start" gate
+does not apply to them), and screens may be enlarged up to 1.6 times (section 4). Everything
+else still holds: the claims registry, reading rule R, offline capture, at most three big
+impacts, and posting only with a yes.
 
 ## 1. Why the "good" version looked machine made
 
@@ -41,15 +44,17 @@ notice that, which is why step 3 below puts a short sample in front of the owner
 
 Write these down in one message (section 11 has the form):
 
-- **The one sentence.** "Someone comments a word, and they get your link by message." If it
+- **The source of the words.** The feature's page, or a list of lines the owner has approved.
+  Without one, ask before planning: the claims check has nothing to compare with.
+- **The one sentence.** "Late invoices get a reminder without you writing it." If it
   needs "and also", that is a second film.
-- **The carried object.** One thing that can be in every scene: here, an orange highlight
-  behind a word. It was the comment, then the whole background, then the keyword in the
-  real form, then the number, then the button.
+- **The carried object.** One thing that can be in every scene: for example a coloured
+  highlight behind a word. It marks the problem, becomes the whole background, lands in the
+  real form, marks the number and ends as the button.
 - **The real screens** at 2x, with fictional data, and which control matters in each.
 - **The offer and its limits**, which always appear together.
-- **What the product does not do.** The words to ban come from here. (Ours: a follow
-  request the platform cannot always confirm, so the film never says "followers only".)
+- **What the product does not do.** The words to ban come from here: a reminder tool can send a
+  reminder, but it cannot promise that anyone pays, so "always" and "guaranteed" are out.
 - **Formats.** Wide 16:9 and tall 9:16 are two designs, not one design cropped.
 
 ## 3. The order of work
@@ -57,8 +62,8 @@ Write these down in one message (section 11 has the form):
 1. **References and rules, half a page.** Watch three to five announcement films at four
    frames a second. Write your own motion rules (section 5 is a start). Take ideas, never
    footage, and delete the downloads afterwards.
-2. **Plan the whole film as a beat table** (section 6), but build only the first third.
-3. **Build an 8 to 9 second sample with sound, in both formats, and stop.** The owner
+2. **Plan the whole film as a beat table** (section 6), but build only the first three scenes.
+3. **Build those 8 to 9 seconds with a first soundtrack, in both formats, and stop.** The owner
    judges the look and feel here, when changing it costs an hour and not a day. Do not
    polish a whole film before this yes.
 4. **Get the sound right on the sample** (section 7). Offer two soundtracks.
@@ -111,7 +116,9 @@ One model can build and another review. Whoever builds never does the review.
    letter, uneven, with a solid caret. Type the last word or two, not the whole message.
 8. **Moves take 10 to 12 frames**, land softly, and only one or two in the film may bounce.
 9. **Nothing freezes.** A hold still drifts a little, and something new happens at least
-   every 20 frames until the final offer. Never more than 6 unchanged frames in a row.
+   every 20 frames until the final offer: a word or object arrives, a letter is typed,
+   something is pressed, or the scene changes. Drift alone does not count. A picture never
+   repeats more than 6 times in a row.
 10. **A sweep needs 9 to 11 frames.** At three frames nobody saw it.
 
 ## 6. The beats of a 22 second trailer
@@ -120,43 +127,52 @@ One model can build and another review. Whoever builds never does the review.
 actions on that grid and any 120 BPM track can be fitted to it. If the first strong beat is not at 0,
 write down its offset and keep it.
 
-| Seconds | What the viewer sees | Words (ours) | What it is for |
-|---|---|---|---|
-| 0.0 to 3.0 | the everyday moment, already happening in frame 0; it piles up | Comments piling up? | they recognise it |
-| 3.0 to 4.7 | the object fills the frame, the name lands, one springy pop | Comment to DM | what it is |
-| 4.7 to 8.7 | the real control, very large; the last words are typed | Send links automatically. | how little work it is |
-| 8.7 to 12.2 | the control becomes the other person's phone; the reason to care | Turn comments into followers. | why they would want it |
-| 12.2 to 16.1 | the reward arrives, the link shortens, a cursor presses it, the music stops for a breath | DM sent | cause and effect, readable on mute |
-| 16.1 to 18.2 | the real number, one camera push | Count the clicks | proof |
-| 18.2 to 22.0 | the offer on white, its limits beside it, the button is pressed on the last hit | Free on every plan / Start free | what to do now |
+The example is a made-up feature, automatic reminders for unpaid invoices:
 
-- **Show who benefits.** The follow scene took the film from "saves time" to "helps me
-  grow", and a fresh viewer scored the film with it higher than the film before it.
-- **Reading time.** Use rule R (0.3 s a word plus 0.9 s) as the target. A headline is
-  settled and uncovered for at least 0.9 s, a long one for 1.5 s, the offer for 3 s. If a
+| Seconds | Frames | What the viewer sees | Words | What it is for |
+|---|---|---|---|---|
+| 0 to 3 | 0 to 90 | the everyday problem, already happening in frame 0; it piles up | Still chasing? | they recognise it |
+| 3 to 5 | 90 to 150 | the highlight fills the frame, the name lands, one springy pop | Auto reminders | what it is |
+| 5 to 9 | 150 to 270 | the real setting, very large; its last words are typed | Set it once. | how little work it is |
+| 9 to 14 | 270 to 420 | the setting becomes the client's phone, the reminder arrives, the client pays, the music stops for a breath | Get paid sooner. | the result, readable on mute |
+| 14 to 18 | 420 to 540 | the real number, one camera push | Watch it work | proof |
+| 18 to 22 | 540 to 660 | the offer with its limit inside it, the button is pressed on the last hit | Free for your first 5 clients / Start free | what to do now |
+
+Scene changes and actions both start on the beat grid. Seconds here are scene lengths: a
+headline that enters late needs its reading time after it has arrived.
+
+- **Show who benefits.** A scene added late took ours from "saves time" to "helps me grow",
+  and a fresh viewer scored that film higher than the one before it.
+- **Reading time.** Rule R (0.3 s a word plus 0.9 s, `reading_rule.py`) must pass. On top of
+  it, a headline is settled and uncovered for at least 0.9 s, one of five words or more for
+  1.5 s, and the offer for 3 s. If a
   line cannot have its time, shorten the line. Our 8-word line was the weakest for reading.
-- **Every claim and its limit share the same frames.** "Free on every plan" never appears
-  without what the free plan includes.
-- **One idea per film.** A second network that works in a different way felt like another film
-  and was cut. Build such a scene so one setting removes it, with the music, checks and
+- **Every claim and its limit share the same frames.** "Free" never appears without
+  what the free plan includes.
+- **One idea per film.** A second idea felt like another film and was cut. Build such a scene so one setting removes it, with the music, checks and
   timings still right in both versions.
 
 ## 7. Sound: the half that was missing
 
-The owner approved the picture of the sample and called its sound "really bad": no typing,
-nothing moving with the animation, a finished track laid on top.
+The owner approved the picture of our sample and rejected its sound: no typing, nothing
+moving with the animation, a finished track laid on top.
 
 1. **Write a cue list first.** Every visible action with its frame: each key, each pop, each
    sweep, landing, press and arrival. Headlines arriving are the exception and stay silent.
-2. **Let a model that can hear write the sound brief.** Give it the current mix as a clean WAV
+2. **Let a model that can hear write the sound brief.** Give it the sample's first mix as a clean WAV
    file (24 kHz mono works), the cue list and a contact sheet. Ask it to say plainly whether
-   it could hear the file; a model that could not will otherwise judge from numbers.
+   it could hear the file; a model that could not will otherwise judge from numbers. If you have no such model, the owner listens with the cue list in hand;
+   never report a sound review that did not happen.
 3. **Generate the music for the film.** A licensed track can still draw an automatic
    copyright claim after you publish. Ask for 120 BPM, instrumental, "bright from the first
    second", what happens at which second, room for the typing, and one resolved final chord.
    Generate two different ideas and let the owner pick. Read the generator's terms for
-   commercial use, keep a record of prompt, date and account, and test a private upload
-   before launch: generated is not proof against a claim.
+   commercial use, and keep a record of prompt, date and account. Generated is
+   not proof against a claim. A private test upload can show one early, but it is an upload:
+   ask the owner first, naming the file and the place.
+   **Measure the tempo that came back** with `scripts/music_map.py`: one of ours was 119.79, which
+   drifts more than a frame by the end. Then cut the take back onto the grid at bar lines, set the
+   picture's grid to the measured tempo, or make another take.
 4. **Generate the effects separately, dry.** "Exactly eight separate one-shot keystrokes, a
    second of silence between them, no music, no reverb." The tool will ignore much of that and
    return minutes of audio; find the clean hits by listening and by silence detection, trim the
@@ -183,12 +199,13 @@ vary the pressure, keep the key release); scratchy sweeps (shorter, softer, less
 - **A fresh viewer** gets only frames of the finished film, no brief. Ask what the product
   does, the strongest and weakest seconds, what looks like a template, and whether a company
   could publish it. If they cannot say what the product does, stop and fix the story.
-- **A fresh listener** gets only the sound and goes second by second. Ask blunt questions:
-  does the typing sound real, can you hear any edit, does it finish once?
+- **A fresh listener** gets only the sound first and goes second by second. Ask blunt
+  questions: does the typing sound real, can you hear any edit, does it finish once? Then hand
+  over the cue list and ask whether each sound fits its action.
 - **Look at every frame of every scene change.** Our weak seconds were all between scenes.
 - **Judge each format alone.** The tall version scored one to one and a half points lower
   every time until it was designed separately.
-- **A score against the plan is not taste.** 8.8 out of 10 and "AI slop" were the same film.
+- **A score against the plan is not taste.** 8.8 out of 10 and "machine made" were the same film.
   The owner's reaction to the sample outranks every score.
 
 ## 9. The tall version
@@ -203,21 +220,23 @@ vary the pressure, keep the key release); scratchy sweeps (shorter, softer, less
 
 | Check | Limit | What it caught |
 |---|---|---|
-| Stillness: `scripts/stillness.py film.mp4` | no more than 6 unchanged frames in a row | the slide-deck feel |
+| Stillness: `scripts/stillness.py film.mp4` | a picture repeats at most 6 times in a row | the slide-deck feel |
 | Rhythm | something new at least every 20 frames, up to the offer | dead time while typing |
-| Headline hold | 27 settled, uncovered frames; 45 for a long line | lines gone before they were read |
+| Headline hold | 27 settled, uncovered frames; 45 for five words or more; plus rule R | lines gone before they were read |
 | Offer | at least 90 frames settled, with its limits in every one of them | a claim without its condition |
 | Empty container | no phone, panel, card or white field without its content, in every scene change | the unfinished-looking frames |
 | Order | the reward is not readable before the action that earns it | the answer visible before the question |
 | Words | approved strings only, banned phrases, no sample label | claims the product cannot keep |
 | Safe area (tall) | all text inside the box in section 9 | text under the app's buttons |
 | Enlargement | at most 1.6x, and a look at full size | soft screens |
-| Cue sync | every action has a cue, within one frame | "nothing moves with the sound" |
+| Cue sync | every action except a headline arriving has a cue, within one frame | "nothing moves with the sound" |
 | Breath | at least 18 dB down, never digital silence | the hole in the music |
 | Loudness | -14 LUFS plus or minus 1, true peak at or below -1 dBTP; sound as long as the picture | files players would turn down or clip |
 
-Only stillness is a ready-made script. `scripts/mix.py` covers loudness for films on the
-bar grid. The rest depend on your film's layout, so they are written per film: plant a
+Stillness, reading rule R and the claims registry are ready-made scripts. `scripts/mix.py`
+sets loudness, but it lines up the loudest point of an effect (not its attack), ducks in steps
+and cuts the music on the final hit, so a trailer's mix is written for the film: attacks on
+the frame, smooth dips, a last chord that rings. The rest depend on your film's layout, so they are written per film: plant a
 fault for each and make sure it is caught. If a check is wrong, correct what it measures and add a planted
 fault; never just move the limit.
 
@@ -226,6 +245,7 @@ fault; never just move the limit.
 ```text
 /product-film Make a launch trailer. Follow references/launch-trailer.md.
 
+PAGE OR APPROVED WORDS: <the feature page, or the list of lines we may use>
 ONE SENTENCE: <what happens for the user, no "and also">
 WHY THEY WOULD WANT IT: <the result, not the feature>
 CARRIED OBJECT: <a shape or word that can be in every scene, or "suggest three">
@@ -244,8 +264,8 @@ both formats, and stop so I can watch it.
 Then, in order:
 
 1. After the beat table: "Good" or "Scene 3 is a second idea, cut it."
-2. After the sample: say what you feel, even if it is vague. "The screens are fine, the
-   sound is really bad, it should move with the typing" was enough to fix ours.
+2. After the sample: say what you feel, even if it is vague. "The screens are
+   fine, the sound should move with the typing" was enough to fix ours.
 3. "Finish the film in the same look. Then have a fresh viewer and a fresh listener review
    it, fix everything in one round, and show me."
 4. "Compare it blind with the last version before you tell me it is better."
@@ -267,9 +287,9 @@ or AI-made, with frame numbers, for each format. 3. The strongest and weakest se
 order."
 
 **Fresh listener.** "Load this WAV as audio and say plainly if you cannot hear it. Go second
-by second. Does the typing sound real? Do the pops, sweeps and landings fit what the cue
-list says? Can you hear any edit? Does it finish once? Score out of 10 against a polished
-brand film, then list fixes in order."
+by second. Does the typing sound real? Can you hear any edit? Does it finish once? Score out of
+10 against a polished brand film, then list fixes in order." Then, with the cue list: "Does
+each pop, sweep and landing fit its action?"
 
 ## 12. Adding a scene, a second version, and handing over
 

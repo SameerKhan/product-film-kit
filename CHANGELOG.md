@@ -6,16 +6,16 @@ Plugin versions live in `plugins/product-film/.claude-plugin/plugin.json`.
 
 - New `references/launch-trailer.md`: a 20 second trailer for one feature, from a 22 second
   film whose first six versions were set aside. It covers the measured difference between
-  the version called "AI slop" and the approved one, building a short sample with sound
+  the version its owner found machine made and the approved one, building a short sample with sound
   first, one object that carries every scene change, flat colour and very large type, a
   sound on every visible action, generated music and effects, separate tall design, fresh
   viewer and listener reviews, checks with limits, copy-ready briefs and hand-over.
-- New `scripts/stillness.py`: finds frozen stretches in a film and fails a trailer with more
-  than 6 unchanged frames in a row. `--selftest` plants a freeze it must catch.
+- New `scripts/stillness.py`: finds frozen stretches in a film and fails a trailer whose
+  picture repeats more than 6 times in a row. `--selftest` plants a freeze and a damaged file.
 - `styles.md` style D, `music.md` on generated music, `rules.md`, `qa-gates.md`, recipe N, and
   pointers from the brief template, the beginner's guide and SKILL.md. For a trailer the new
-  page replaces three defaults: music before storyboard, at most three impacts, and no
-  enlargement of screens (up to 1.6 times, looked at full size).
+  page replaces three defaults: music before storyboard, an accent at every slide start
+  (headlines arrive silently), and no enlargement of screens (up to 1.6 times, looked at full size).
 - README rewritten to be shorter and clearer: three steps to start, a table to pick a film,
   a drawn example of a trailer, a moving preview, who does what, and grouped guides.
 

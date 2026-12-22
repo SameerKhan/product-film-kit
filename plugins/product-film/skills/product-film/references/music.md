@@ -39,11 +39,13 @@ Licensed tracks first; generated music is at the end of this page.
 
 A licensed track can still draw an automatic copyright claim after publishing; it happened
 to one of our films. Music generated for the film avoids sharing a track with
-other videos, but it is not a guarantee, so test a private upload before launch.
+other videos, but it is not a guarantee. A private test upload can show a claim
+early; ask the owner first, naming the file and the place.
 
 - **Fix the grid first.** 120 BPM at 30 frames a second gives 15 frames a beat and 60 a bar.
   Animate on that grid, then order music at 120 BPM and measure what comes back: one of our
-  takes was 119.79.
+  takes was 119.79, more than a frame out by the end of a 20 second film. Cut it back on
+  bar lines, move the picture's grid to it, or make another take.
 - **Say what happens at which second**, name the instruments, ask for a bright start and one
   resolved final chord, and list what to leave out. Do not name artists or songs.
 - **Order the effects separately**, dry, one shot at a time with silence between them. Expect

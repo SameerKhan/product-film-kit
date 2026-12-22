@@ -116,7 +116,7 @@ their own cut and you want it on the real product?** Follow
 - `references/launch-trailer.md`: the 20 second feature trailer: one carried object, flat colour and huge type, a sound on every action, sample first, copy-ready briefs
 - `references/first-film-for-beginners.md`: the whole job in very simple words, with a real launch film as the example
 - `references/brief-template.md`: the one message to write first (template, field guide, filled-in examples)
-- `references/recipes.md`: the exact messages to type, in order, for each kind of film and each kind of rework (recipes A to M)
+- `references/recipes.md`: the exact messages to type, in order, for each kind of film and each kind of rework (recipes A to N)
 - `references/walkthrough.md`: the whole job step by step from the owner's side, worked example prompts, troubleshooting
 - `references/rules.md`: every rule, with the failure that produced it
 - `references/music.md`: choosing, measuring and cutting to a track
