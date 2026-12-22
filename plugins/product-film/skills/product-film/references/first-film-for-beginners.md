@@ -8,6 +8,10 @@ The example all the way through is a real film: the launch film for the Design e
 long, it shows the real editor, and it is cut to one song. You can make the same kind of
 film for your own product by following the same steps.
 
+**Want something much shorter?** For a 20 second trailer about one new feature, read
+`launch-trailer.md`. The safety rules here still count, but the order is different: you watch a
+short sample first.
+
 ## The big idea, in one picture
 
 A launch film is like a picture book with music.

@@ -451,6 +451,27 @@ product pictures. Follow `references/rebuild-on-a-teammates-cut.md`.
    16:9 thumbnail and 9:16 and 4:5 covers in the brand's thumbnail style. You send them
    to the team; posting is their step, after your go.
 
+## Recipe N. A 20 second launch trailer for one feature
+
+For announcing one feature on social feeds, in the app and on its page. Follow
+`references/launch-trailer.md`; its section 11 has the full first message.
+
+1. "/product-film Make a launch trailer for [feature]. In one sentence: [what happens for
+   the user]. Real screens are in [folder]. The offer is [words] with its limits [words].
+   Never say [what it cannot promise]. White and [brand colour], our website font, 16:9 and
+   9:16. Suggest three objects that could carry the eye through every scene, and show me the
+   beat table."
+2. "Build only the first 8 to 9 seconds, with sound, in both formats, and stop."
+3. After watching: say what you feel about the picture and the sound separately. "The
+   picture is right. The sound should move with the typing and the pops. Give me two
+   soundtracks made for it."
+4. "Finish the film in the same look. A viewer and a listener who have never seen it review
+   it, you fix everything in one round, two rounds at most. Then show me."
+5. "Compare it with [the last version] with the names hidden, and tell me which won."
+6. After you approve: "Give me both films, a cover for each, silent clips for the app and
+   captions per channel. Do not post anything." Publishing is a separate approval.
+7. "List the rejected versions with sizes. I will say which to delete."
+
 ## Short replies that move things along
 
 | When Claude asks | You can answer |

@@ -1,7 +1,7 @@
-# Three proven styles
+# Four proven styles
 
-Both styles share the rules, the music-first structure and the gates. They
-differ in how a feature is introduced. Pick one per film; mixing them reads as
+Styles A to C share the rules, the music-first structure and the gates, and
+differ in how a feature is introduced. Style D, the short trailer, has its own page. Pick one per film; mixing them reads as
 two films stitched together.
 
 ## A. Crisp real-app (the "product is the hero" cut)
@@ -78,3 +78,11 @@ on the action, a recap of every solved state, proof, and the ask. One signature 
 sits on the biggest music lift; in the case study it was the real app re-skinning to
 an agency's brand (see `rebrand-capture.md`). It suits a landing-page hero whose job
 is recognition ("that is my week") before features.
+
+## D. Launch trailer (the 20 second announcement)
+
+Flat white and flat brand colour, very large type, the product cropped to one control, one
+object that changes shape and carries the eye from the first frame to the button, and a
+sound under every action. It suits one new feature on social feeds, in the app and at the
+top of its page. It has its own order of work, music approach and limits: see
+`launch-trailer.md`. Do not borrow its 1.6 times enlargement for styles A to C.

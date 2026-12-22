@@ -1,5 +1,7 @@
 # Music: choose, measure, cut
 
+Licensed tracks first; generated music is at the end of this page.
+
 ## Choosing
 1. Shortlist 5 to 10 licensed tracks (check the licence page itself: ads and web
    use allowed? remixing allowed? Content ID registration banned?). Save a dated
@@ -32,3 +34,26 @@
 - If the reading rule leaves no slack before a lift, snap to half-beats rather
   than lengthening the film.
 - Button ending: cut the music on the final hit (25 ms fade) and let the hit ring.
+
+## Generated music (for a launch trailer, or when licences keep causing claims)
+
+A licensed track can still draw an automatic copyright claim after publishing; it happened
+to one of our films. Music generated for the film avoids sharing a track with
+other videos, but it is not a guarantee, so test a private upload before launch.
+
+- **Fix the grid first.** 120 BPM at 30 frames a second gives 15 frames a beat and 60 a bar.
+  Animate on that grid, then order music at 120 BPM and measure what comes back: one of our
+  takes was 119.79.
+- **Say what happens at which second**, name the instruments, ask for a bright start and one
+  resolved final chord, and list what to leave out. Do not name artists or songs.
+- **Order the effects separately**, dry, one shot at a time with silence between them. Expect
+  minutes of extra audio back; cut out the good hits.
+- **Takes often sag about two thirds in.** Ask for "the biggest lift at N seconds, hold the
+  peak to the end", then measure again.
+- **Judge by ear, blind**, with a person or a model that can hear audio, before looking at
+  numbers.
+- **You may cut your own generated track** on bar lines if the generator's terms allow edits.
+  Never change its speed or pitch.
+- **Keep a record** of the tool, plan, prompt, date and the terms that allow commercial use.
+
+`launch-trailer.md` section 7 has the full method, from cue list to final mix.

@@ -1,12 +1,12 @@
 ---
 name: product-film
-description: Make a fast, music-driven product launch film for a SaaS landing page (hero cut plus 1:1 and ad cut-downs) from real product footage, with every claim traceable to the page and every gate measured. Use when someone asks for a launch video, teaser, hero video, product film, or a video for a landing page, or says "make it hooking", "cut it to the music", or "use real app footage". Also covers short vertical cuts from someone speaking to camera, including recuts of an editor's finished video.
+description: Make a fast, music-driven product launch film for a SaaS landing page (hero cut plus 1:1 and ad cut-downs), or a 20 second launch trailer for one feature, from real product footage, with every claim traceable to the page and every gate measured. Use when someone asks for a launch video, launch trailer, product demo trailer, feature announcement video, teaser, hero video, product film, or a video for a landing page, or says "make it hooking", "cut it to the music", or "use real app footage". Also covers short vertical cuts from someone speaking to camera, including recuts of an editor's finished video.
 ---
 
 # Product film
 
-A workflow for building a 30 to 60 second product launch film that people watch
-to the end. It was distilled from a real production (see
+A workflow for building a 30 to 60 second product launch film, or a 20 second
+feature trailer, that people watch to the end. It was distilled from a real production (see
 `references/case-study.md`): several cuts were rejected by the owner as
 "monotonous", "too slow" or "empty", and each rule below exists because a cut
 failed without it.
@@ -14,6 +14,12 @@ failed without it.
 The film is built as code (HTML + GSAP rendered to MP4 with HyperFrames, or any
 deterministic HTML-to-video renderer), so every rule is checkable by a script,
 not just by taste.
+
+**Asked for a launch trailer, teaser, product demo trailer or announcement video of about 20
+seconds for one feature?** Follow `references/launch-trailer.md` first. It has its own order
+of work (a short sample with sound before anything else), look, motion and sound rules, and
+where it differs from the rules and phases below, it wins. The rules about real screens,
+claims, demo data, capture safety, review marks and publishing apply to every film.
 
 ## The non-negotiables (read `references/rules.md` for the full list)
 
@@ -107,6 +113,7 @@ their own cut and you want it on the real product?** Follow
 
 ## Files
 
+- `references/launch-trailer.md`: the 20 second feature trailer: one carried object, flat colour and huge type, a sound on every action, sample first, copy-ready briefs
 - `references/first-film-for-beginners.md`: the whole job in very simple words, with a real launch film as the example
 - `references/brief-template.md`: the one message to write first (template, field guide, filled-in examples)
 - `references/recipes.md`: the exact messages to type, in order, for each kind of film and each kind of rework (recipes A to M)
@@ -128,7 +135,7 @@ their own cut and you want it on the real product?** Follow
 - `references/rework-after-feedback.md`: reworking an approved film after the team's notes (search every take for a retired word, what the AI feature really does, finishing the design in the real editor, content-hash staging, narrow-format and OCR traps, gate conflicts, approval and hand-off for posting)
 - `references/rebuild-on-a-teammates-cut.md`: rebuilding a teammate's cut on real product output (what to take and what to rebuild, design-led scenes, every asset the product loads, no hand-made designs under an AI headline, shareable ending posts, pacing a result, in-house sound, one review page, final files for upload)
 - `references/case-study.md`: the production this was distilled from
-- `scripts/`: `claims_gate.py`, `music_map.py`, `mix.py`, `reading_rule.py`, `ocr.swift`,
+- `scripts/`: `claims_gate.py`, `music_map.py`, `mix.py`, `stillness.py`, `reading_rule.py`, `ocr.swift`,
   `ocr_gate.py`, `rename.py`, `fetch.sh`, `render.sh`, `capture/harness.mjs`
   (each has usage in its header)
 - `examples/`: a cue sheet, a reading-rule node list, OCR checks and a rename

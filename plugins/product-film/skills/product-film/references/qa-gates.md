@@ -26,6 +26,7 @@
 | Re-skin brand | before the wipe the verified brand surfaces are vendor-coloured, after it agency-coloured (and under 5 % vendor colour), measured on the delivered frames | pixel sampling of mapped target rects |
 | Re-skin text | after the wipe the window never shows the vendor's display name, in any case; every frame must actually be read | OCR, fail-closed (see below) |
 | Final | every on-screen string is readable in every delivered file, at the time it should be | OCR spot checks on each encode |
+| Stillness (trailers) | the longest run of unchanged frames, and the share of the film that is frozen | `scripts/stillness.py` |
 
 Always run a negative control for every gate (a planted defect the gate must
 catch), and check it fails for the reason it plants. The case-study pipeline plants

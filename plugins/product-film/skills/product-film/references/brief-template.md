@@ -48,6 +48,9 @@ WHO SIGNS OFF: <you, or a named person>
 PUBLISHING: <not until I say so>
 ```
 
+**Making a 20 second launch trailer for one feature?** Use the shorter form in
+`launch-trailer.md`, section 11, instead.
+
 ## What each field is for, with a good and a bad answer
 
 | Field | Why Claude needs it | Good | Bad |

@@ -189,6 +189,20 @@
 - **Gate the sound of every encode, web copies included.** A small copy with re-encoded
   sound peaked at +0.8 dBTP while its master was at -2.9.
 
+## Launch trailer (`launch-trailer.md`)
+- **Show the owner an 8 to 9 second sample with sound before building the film.** A version
+  that passed every check and scored 8.8 out of 10 was called "AI slop" after it was finished.
+- **Measure stillness.** That version was frozen on about one frame in five, with a 68-frame
+  freeze. `scripts/stillness.py` fails a trailer with more than 6 unchanged frames in a row.
+- **One object carries every scene change, and no container arrives empty.** The frames that
+  looked machine made were an empty phone, an empty panel and a blank button between scenes.
+- **Every visible action has its sound, on its frame.** A finished track with three effects was
+  heard as music laid over a video.
+- **The film ends once**, on the button press. A flourish before it sounded like two endings.
+- **A pause in the music keeps its tail.** Digital silence sounded like a fault.
+- **Design the tall version separately.** Cropped or reflowed, it scored lower every time.
+- **Test blind before calling a newer version better.** Two newer versions lost to the first.
+
 ## Operations
 - **Never keep a production in a temporary directory.** A reboot wiped one; recovery
   needed a transcript replay and every approval hash to prove it.
