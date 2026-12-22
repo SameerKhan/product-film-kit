@@ -82,7 +82,7 @@ One model can build and another review. Whoever builds never does the review.
   glow, glass, soft shadow or tilted card.
 - **Very large type**, off centre, in the font your website uses: at least 150 px in 1920
   wide and 130 px in 1080 wide for the main headlines. Size does the work decoration did.
-- **One headline at a time.** Three to five words. The product's own text does not count.
+- **One headline at a time.** Two to five words. The product's own text does not count.
 - **Crop the product to one object.** No browser frame, no whole page. A white card on the
   brand colour looks finished; grey outlines on white look like a wireframe.
 - **Real screens only.** You may crop, reflow a field to a narrower width the product really
@@ -134,11 +134,11 @@ The example is a made-up feature, automatic reminders for unpaid invoices:
 | 0 to 3 | 0 to 90 | the everyday problem, already happening in frame 0; it piles up | Still chasing? | they recognise it |
 | 3 to 5 | 90 to 150 | the highlight fills the frame, the name lands, one springy pop | Auto reminders | what it is |
 | 5 to 9 | 150 to 270 | the real setting, very large; its last words are typed | Set it once. | how little work it is |
-| 9 to 14 | 270 to 420 | the setting becomes the client's phone, the reminder arrives, the client pays, the music stops for a breath | Get paid sooner. | the result, readable on mute |
+| 9 to 14 | 270 to 420 | the setting becomes the client's phone, the reminder arrives, the client opens it, the music stops for a breath | Skip the follow-ups. | the result, readable on mute |
 | 14 to 18 | 420 to 540 | the real number, one camera push | Watch it work | proof |
 | 18 to 22 | 540 to 660 | the offer with its limit inside it, the button is pressed on the last hit | Free for your first 5 clients / Start free | what to do now |
 
-Scene changes and actions both start on the beat grid. Seconds here are scene lengths: a
+Scene changes and actions both start on the beat grid. The seconds are where each scene starts and ends: a
 headline that enters late needs its reading time after it has arrived.
 
 - **Show who benefits.** A scene added late took ours from "saves time" to "helps me grow",
@@ -170,8 +170,9 @@ moving with the animation, a finished track laid on top.
    commercial use, and keep a record of prompt, date and account. Generated is
    not proof against a claim. A private test upload can show one early, but it is an upload:
    ask the owner first, naming the file and the place.
-   **Measure the tempo that came back** with `scripts/music_map.py`: one of ours was 119.79, which
-   drifts more than a frame by the end. Then cut the take back onto the grid at bar lines, set the
+   **Measure the tempo that came back.** `scripts/music_map.py` finds it to the nearest 0.5; then
+   compare the time of a beat near the end with the grid. One of ours was 119.79, more than a
+   frame out by the end. Then cut the take back onto the grid at bar lines, set the
    picture's grid to the measured tempo, or make another take.
 4. **Generate the effects separately, dry.** "Exactly eight separate one-shot keystrokes, a
    second of silence between them, no music, no reverb." The tool will ignore much of that and

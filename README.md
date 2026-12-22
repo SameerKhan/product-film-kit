@@ -19,7 +19,7 @@ motion, the music and the sound. You watch, say what you think, and approve.
 You do not need video software or editing skills.
 
 <p align="center">
-  <img src="media/readme-preview.gif" alt="Nine seconds of a launch film made with the kit: a design editor opens from a post, a croissant advert is edited, and a caption becomes three designs." width="720">
+  <img src="media/readme-preview.gif" alt="A few seconds of a launch film made with the kit: a design editor opens from a post, a croissant advert is edited, and a caption becomes three designs." width="720">
 </p>
 
 ## Start in three steps
@@ -41,7 +41,7 @@ A **20 second trailer** for one new feature:
 /product-film Make a launch trailer.
 PAGE: [link to the feature's page, or the lines you may use]
 ONE SENTENCE: [late invoices get a reminder without you writing it]
-WHY THEY WOULD WANT IT: [they get paid sooner]
+WHY THEY WOULD WANT IT: [no more chasing clients]
 SCREENS: [folder with screenshots, or how to start the app with made-up data]
 OFFER AND LIMITS: [free for your first 5 clients]
 BUTTON: [Start free, example.com]
@@ -90,7 +90,7 @@ One object carries the viewer from the first second to the button. In this made-
 it is the orange highlight: it marks the problem, fills the screen, lands in the real
 setting, marks the result and becomes the button.
 
-![Six frames of a made-up trailer: late invoices pile up, the name Auto reminders fills the screen, a setting is shown, the customer pays, 12 invoices are paid, and a Start free button.](media/readme-trailer-beats.png)
+![Six frames of a made-up trailer: late invoices pile up, the name Auto reminders fills the screen, a setting is shown, the customer gets the message, 12 invoices are paid, and a Start free button.](media/readme-trailer-beats.png)
 
 Four things made our own trailer work after six earlier versions were set aside:
 
@@ -135,7 +135,7 @@ You get the film in the formats you ask for, a cover image, smaller web versions
 - **No real customers.** Made-up data only, and names are searched for first.
 - **Your live site is left alone.** The app is filmed from a local copy with network requests
   blocked or answered by test data. No test signups.
-- **Your approvals count.** If something you approved changes, delivery stops until you
+- **Your approvals count.** They are kept apart from the tools that build the film. If something you approved changes, delivery stops until you
   approve it again. [How this works](plugins/product-film/skills/product-film/references/pipeline-ops.md).
 - **Checked before you watch.** Some checks are ready-made scripts, others are written for
   your film, and Claude says which ones ran. [See the checks](plugins/product-film/skills/product-film/references/qa-gates.md).
@@ -148,7 +148,7 @@ You get the film in the formats you ask for, a cover image, smaller web versions
 | [Claude Code](https://claude.com/claude-code) | running the skill |
 | `ffmpeg`, Python 3.9 or newer, Node 22 | sound, checks and rendering |
 | [HyperFrames](https://github.com/heygen-com/hyperframes), or another tool that renders HTML to video | turning the film into MP4 |
-| Music you may use | licensed, or generated for the film (you bring the account) |
+| Music and sound effects you may use | licensed, or generated for the film (you bring the account) |
 
 On a Mac with [Homebrew](https://brew.sh), type `brew install ffmpeg node@22 python` in
 Terminal. Claude can guide you through the rest.
@@ -207,7 +207,7 @@ at the top of the file. Claude runs them for you.
 | `rename.py` | swaps demo names in a copy of your app's source |
 | `fetch.sh` | downloads assets safely (https only, allowed hosts, hashed) |
 | `render.sh` | renders with a timeout and clean shutdown |
-| `capture/harness.mjs` | captures real app screens with all network access blocked |
+| `capture/harness.mjs` | captures real app screens with the browser's network access blocked |
 
 Checks that depend on a film's own layout (safe areas, empty containers, camera pushes) are
 described in the guides, and Claude writes them for your film. The film-specific pipelines

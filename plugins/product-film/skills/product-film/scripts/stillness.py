@@ -20,30 +20,35 @@ FF = ['ffmpeg', '-v', 'error', '-nostdin', '-protocol_whitelist', 'file,pipe']
 
 def probe(path):
     out = subprocess.run(['ffprobe', '-v', 'error', '-protocol_whitelist', 'file,pipe', '-select_streams', 'v:0',
-                          '-show_entries', 'stream=width,height,avg_frame_rate,nb_frames', '-of', 'default=nw=1', path],
+                          '-show_entries', 'stream=width,height,avg_frame_rate', '-of', 'default=nw=1', path],
                          capture_output=True, text=True, check=True).stdout
     v = dict(l.split('=', 1) for l in out.split())
     a, b = v['avg_frame_rate'].split('/')
-    n = v.get('nb_frames', '')
-    return int(v['width']), int(v['height']), float(a) / float(b), int(n) if n.isdigit() else None
+    return int(v['width']), int(v['height']), float(a) / float(b)
 
 
 def differences(path, w, h):
     """Mean absolute difference between each frame and the one before it."""
     H = max(2, round(480 * h / w))
     size = 480 * H
+    log = tempfile.TemporaryFile()
     p = subprocess.Popen(FF + ['-xerror', '-err_detect', 'explode', '-i', path, '-map', '0:v:0', '-vf',
                                f'scale=480:{H}:flags=area,format=gray,tblend=all_mode=difference',
                                '-fps_mode', 'passthrough', '-pix_fmt', 'gray', '-f', 'rawvideo', '-'],
-                         stdout=subprocess.PIPE)
+                         stdout=subprocess.PIPE, stderr=log)
     out = []
     while True:
         frame = p.stdout.read(size)
         if len(frame) < size:
             break
         out.append(sum(frame) / size)
-    if p.wait() or frame:
-        raise ValueError('ffmpeg could not decode the whole film')
+    code = p.wait()
+    log.seek(0)
+    said = log.read().decode(errors='replace').strip()
+    log.close()
+    # a cut-off file can end early with exit code 0: ffmpeg then only says so on stderr
+    if code or frame or said:
+        raise ValueError('ffmpeg could not decode the whole film' + (': ' + said.splitlines()[0] if said else ''))
     return out
 
 
@@ -57,12 +62,10 @@ def longest(diffs, floor):
 
 
 def check(path, floor, limit):
-    w, h, fps, expected = probe(path)
+    w, h, fps = probe(path)
     d = differences(path, w, h)
     if not d:
         raise ValueError('fewer than two frames')
-    if expected and len(d) + 1 < expected - 1:   # a damaged file can end early without an error
-        raise ValueError(f'only {len(d) + 1} of {expected} frames could be read')
     n, at = longest(d, floor)
     ok = n <= limit
     print(f'{len(d) + 1} frames at {fps:g} fps')
