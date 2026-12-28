@@ -6,7 +6,7 @@
 
 Describe your product to Claude Code in plain words, and it makes the launch video from your real app: the story, the screens, the motion, the music and the sound.
 
-You don't need video software, and you don't need to know how to edit. You watch, you say what you feel ("too fast", "this bit is boring"), and Claude goes and fixes it. The clip above is from [a 54 second film](media/example-agency-hero-720p.mp4) made this way for [Social Champ](https://www.socialchamp.com). Watch it with the sound on, because a lot of the work went into the music!
+You don't need video software, and you don't need to know how to edit. You watch, you say what you feel ("too fast", "this bit is boring"), and Claude goes and fixes it. The clip above is from a film made this way for [Social Champ](https://www.socialchamp.com), and [here is a whole one](media/example-designs-launch-720p.mp4), 60 seconds long. Watch it with the sound on, because a lot of the work went into the music!
 
 ## Install
 
@@ -155,7 +155,7 @@ One of the checks reads the words inside the frames, and that one only works on 
 
 If you have never made a video before, start with [your first launch film, explained very simply](plugins/product-film/skills/product-film/references/first-film-for-beginners.md). It assumes nothing!
 
-[All the guides and scripts](docs/guides.md) · [What's new](CHANGELOG.md) · [A second film, for a design editor](media/example-designs-launch-720p.mp4) (60 s, the people in it are AI-generated photos from the product's own templates) · [All my Claude Code skills](https://www.sameerahmedkhan.com/claude-code-skills/)
+[All the guides and scripts](docs/guides.md) · [What's new](CHANGELOG.md) · The people in the [example film](media/example-designs-launch-720p.mp4) are AI-generated photos from the product's own templates · [All my Claude Code skills](https://www.sameerahmedkhan.com/claude-code-skills/)
 
 Issues and pull requests are welcome. Run `bash scripts/check.sh` first, and if you add a rule, tell us which failure it prevents.
 
