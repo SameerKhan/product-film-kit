@@ -1,41 +1,37 @@
-<p align="center">
-  <img src="media/readme-banner.png" alt="Launch films from your real product. You describe it, Claude Code makes it." width="100%">
-</p>
-
-<p align="center">
-  <a href="#start-in-three-steps"><b>Start here</b></a> ·
-  <a href="#pick-your-film"><b>Pick your film</b></a> ·
-  <a href="#watch-two-films-it-made"><b>Watch examples</b></a> ·
-  <a href="#guides"><b>Guides</b></a> ·
-  <a href="CHANGELOG.md"><b>What's new</b></a>
-</p>
-
 # product-film-kit
 
-This is a skill for [Claude Code](https://claude.com/claude-code). You tell Claude about your
-product in plain words, and it makes the launch video: the story, the real screens, the
-motion, the music and the sound. You watch, say what you think, and approve.
-
-You do not need video software or editing skills.
-
 <p align="center">
-  <img src="media/readme-preview.gif" alt="A few seconds of a launch film made with the kit: a design editor opens from a post, a croissant advert is edited, and a caption becomes three designs." width="720">
+  <img src="media/readme-demo.gif" width="760" alt="Nine seconds of a launch film made with the kit. Unread emails pile up beside the words Still chasing client approvals, a cursor approves a post in the real app, and the whole app changes from orange to blue.">
 </p>
 
-## Start in three steps
+Describe your product to Claude Code in plain words, and it makes the launch video from your real app: the story, the screens, the motion, the music and the sound.
 
-**1. Install it.** You need [Claude Code](https://claude.com/claude-code) and
-[a few free tools](#what-you-need). Make a folder for your film, open Claude Code in it and
-type these two lines, one at a time:
+You don't need video software, and you don't need to know how to edit. You watch, you say what you feel ("too fast", "this bit is boring"), and Claude goes and fixes it. The clip above is from [a 54 second film](media/example-agency-hero-720p.mp4) made this way for [Social Champ](https://www.socialchamp.com). Watch it with the sound on, because a lot of the work went into the music!
+
+## Install
+
+Make a folder for your film, open [Claude Code](https://claude.com/claude-code) in it, and type these one at a time:
 
 ```text
 /plugin marketplace add SameerKhan/product-film-kit
 /plugin install product-film@product-film-kit
 ```
 
-**2. Say what you want.** Copy one of these and change the parts in brackets.
+Then try it on something you have already shipped:
 
-A **20 second trailer** for one new feature:
+```text
+/product-film Make a 20 second trailer for [your feature]. The words come from [its page].
+Show me the scenes first. Then build only the first 9 seconds, with sound, and stop.
+```
+
+Nine seconds is enough to know if you like the look, and changing your mind at that point is cheap. When it feels right, say "Good. Finish the film in the same look."
+
+## Which film do you want?
+
+Open the one that sounds like you, copy the message, and change the parts in brackets.
+
+<details>
+<summary><b>I have one new feature to announce</b> (about 20 seconds)</summary>
 
 ```text
 /product-film Make a launch trailer.
@@ -52,7 +48,12 @@ Show me the scenes and their timing. Then build only the first 8 to 9 seconds, w
 sound, in both formats, and stop.
 ```
 
-A **50 second film** for your landing page:
+[How a trailer is built, step by step](plugins/product-film/skills/product-film/references/launch-trailer.md)
+
+</details>
+
+<details>
+<summary><b>My landing page needs a film</b> (45 to 60 seconds)</summary>
 
 ```text
 /product-film Make a 50 second film for [your page URL].
@@ -60,182 +61,102 @@ Our buyers are [who]. Their problems are [1], [2] and [3].
 Show each problem, then our real app solving it. Landscape and square.
 ```
 
-**3. Watch and answer.** Claude shows you a plan, then stills or a short sample, then the
-film. Say what you feel in your own words: "too fast", or "the sound should move with the
-typing". When the sample is right, reply **"Good. Finish the film in the same look."** When
-the film is right, reply **"Approved."** Claude does not post it anywhere.
+[Recipe A has the rest of the messages](plugins/product-film/skills/product-film/references/recipes.md#recipe-a-problem-led-landing-page-hero-about-50-s)
 
-> [!TIP]
-> Never made a video before? Read
-> **[your first launch film, explained very simply](plugins/product-film/skills/product-film/references/first-film-for-beginners.md)**.
+</details>
 
-## Pick your film
+<details>
+<summary><b>I want to show one feature working, step by step</b> (about 30 seconds)</summary>
 
-| You want | Length | Tell Claude to follow |
-|---|---|---|
-| **To announce one new feature** on social, in your app and on its page | about 20 s | [Launch trailer](plugins/product-film/skills/product-film/references/launch-trailer.md) |
-| **A film for your landing page** that shows buyers their problem being solved | 45 to 60 s | [Recipe A](plugins/product-film/skills/product-film/references/recipes.md#recipe-a-problem-led-landing-page-hero-about-50-s) |
-| **To show one feature working**, step by step | about 30 s | [Recipe B](plugins/product-film/skills/product-film/references/recipes.md#recipe-b-single-feature-launch-about-30-s-crisp-real-app) |
-| **To introduce your brand** | about 45 s | [Recipe C](plugins/product-film/skills/product-film/references/recipes.md#recipe-c-brand-introduction-about-45-s-chapter-style) |
-| **Short ads** from a film you already like | 6 and 15 s | [Recipe G](plugins/product-film/skills/product-film/references/recipes.md#recipe-g-ad-cut-downs-from-an-approved-film) |
-| **Vertical clips** of someone talking to camera | up to 60 s | [Recipe H](plugins/product-film/skills/product-film/references/recipes.md#recipe-h-short-vertical-cuts-from-a-talking-head-video) |
-| **To change a film** after your team has watched it | any | [Recipes K and L](plugins/product-film/skills/product-film/references/recipes.md#recipe-k-add-a-beat-to-an-approved-film-in-every-format) |
+```text
+/product-film Make a 30 second launch film for [feature] on [its page URL]. Crisp real-app
+style: one problem line, the real flow, the result, the call to action. Landscape and square.
+```
 
-Every recipe lists the exact messages to type, in order.
-[See all of them](plugins/product-film/skills/product-film/references/recipes.md).
+[Recipe B](plugins/product-film/skills/product-film/references/recipes.md#recipe-b-single-feature-launch-about-30-s-crisp-real-app)
 
-## How a 20 second trailer works
+</details>
 
-One object carries the viewer from the first second to the button. In this made-up example
-it is the orange highlight: it marks the problem, fills the screen, lands in the real
-setting, marks the result and becomes the button.
+<details>
+<summary><b>People don't know who we are yet</b> (a 45 second introduction)</summary>
+
+```text
+/product-film Make a 45 second introduction film for first-time visitors to [your site].
+Chapter style: a title card per feature. Our three core features are [1], [2], [3].
+```
+
+[Recipe C](plugins/product-film/skills/product-film/references/recipes.md#recipe-c-brand-introduction-about-45-s-chapter-style)
+
+</details>
+
+<details>
+<summary><b>I already have a film I like, and I need short ads from it</b> (6 and 15 seconds)</summary>
+
+```text
+From the approved film, make a 15 second cut and a 6 second cut, plus 9:16 versions of both.
+```
+
+[Recipe G](plugins/product-film/skills/product-film/references/recipes.md#recipe-g-ad-cut-downs-from-an-approved-film)
+
+</details>
+
+<details>
+<summary><b>Something else</b> (someone talking to camera, a film with team notes, a product that isn't built yet)</summary>
+
+- [Vertical clips of someone talking](plugins/product-film/skills/product-film/references/recipes.md#recipe-h-short-vertical-cuts-from-a-talking-head-video)
+- [Your team watched the film and sent notes](plugins/product-film/skills/product-film/references/recipes.md#recipe-l-rework-an-approved-film-after-the-teams-notes)
+- [Nothing to show yet, only designs](plugins/product-film/skills/product-film/references/recipes.md#recipe-f-pre-launch-nothing-to-run-yet)
+- [All the recipes](plugins/product-film/skills/product-film/references/recipes.md)
+
+</details>
+
+## How it goes
+
+```mermaid
+flowchart TD
+  A[You describe the product] --> B[Claude plans the scenes]
+  B --> C[You watch a short sample or stills]
+  C --> D{How does it feel?}
+  D -- not yet --> E[You say why, in your own words]
+  E --> C
+  D -- good --> F[Claude builds every size and checks it]
+  F --> G[You watch it all and say Approved]
+```
+
+A trailer takes hours, mostly without you. A landing page film takes about a day. Claude does the capturing, the animation, the mixing and the checks, and most of your own time goes into watching and answering.
+
+## Twelve versions (yes, twelve)
+
+The film at the top went through twelve versions before it was right. The notes along the way were "too slow", then "monotonous", then "screens look pretty empty", then "looks nice, but no wow". Each of those became a rule in the kit, so hopefully your film doesn't need twelve. The whole story is in [the case study](plugins/product-film/skills/product-film/references/case-study.md).
+
+The 20 second trailer took a few goes too. Six versions were set aside, and the sixth had passed every single check! It still looked machine made. When we measured it, about 1 frame in 5 was standing still. So now there is a check for that, and you get to see a short sample before anyone builds the whole thing.
+
+This is what we ended up with, drawn here for a made-up invoicing app. Follow the orange, it carries you from the problem to the button:
 
 ![Six frames of a made-up trailer: late invoices pile up, the name Auto reminders fills the screen, a setting is shown, the client answers Paid, 12 invoices are paid, and a Start free button.](media/readme-trailer-beats.png)
 
-Four things made our own trailer work after six earlier versions were set aside:
+## What it won't do
 
-- **Watch a short sample first.** Judge the look and sound in 9 seconds before anyone
-  builds 20.
-- **It keeps moving.** The version that looked machine made stood still on about 1 frame in 5.
-- **Actions have a sound**: typing, pops, sweeps, the press of the button.
-- **Keep it flat and big.** Two colours, one headline, one piece of the real product.
-
-[Read the full method, with prompts to copy](plugins/product-film/skills/product-film/references/launch-trailer.md).
-
-## Watch two films it made
-
-| | |
-|---|---|
-| [![Six moments from the agency film](media/example-agency-hero-storyboard.jpg)](media/example-agency-hero-720p.mp4) | [![Moments from the design editor film](media/example-designs-launch-storyboard.jpg)](media/example-designs-launch-720p.mp4) |
-| **[Agency page film](media/example-agency-hero-720p.mp4)** (54 s). Four problems agencies have, each solved in the real app. | **[Design editor launch](media/example-designs-launch-720p.mp4)** (60 s). A new feature shown through real posts made in it. |
-
-Both were made for [Social Champ](https://www.socialchamp.com). The product screens are real,
-with demo data. In the second, the people are AI-generated photos from the product's own
-templates and the names are made up. The story of how the first one went through twelve versions is in the
-[case study](plugins/product-film/skills/product-film/references/case-study.md).
-
-## Who does what
-
-| Step | You | Claude |
-|---|---|---|
-| **Brief** | describe the product, the viewer and the offer | reads your page and asks what is missing |
-| **Plan** | cut anything untrue or boring | writes the scenes, timed to the beat |
-| **Screens** | check that no real customer shows | captures your real app from a local copy, with demo data |
-| **Build** | watch the stills or the sample | animates and renders every format |
-| **Sound** | listen, choose a track | fits the music and puts sounds on the action |
-| **Checks** | nothing | checks the words, motion and sound, then fixes faults |
-| **Approve** | watch every format, say yes or no | hands you the files; posting stays with you |
-
-You get the film in the formats you ask for, a cover image, smaller web versions, and a list of which checks ran and what they found.
-
-## The promises it keeps
-
-- **Your real product.** Screens are never AI-generated.
-- **True words.** Every line comes from your page or from you, and limits stay next to the claim.
-- **No real customers.** Made-up data only, and names are searched for first.
-- **Your live site is left alone.** The app is filmed from a local copy with network requests
-  blocked or answered by test data. No test signups.
-- **Your approvals count.** They are kept apart from the tools that build the film. If something you approved changes, delivery stops until you
-  approve it again. [How this works](plugins/product-film/skills/product-film/references/pipeline-ops.md).
-- **Checked before you watch.** Some checks are ready-made scripts, others are written for
-  your film, and Claude says which ones ran. [See the checks](plugins/product-film/skills/product-film/references/qa-gates.md).
-- **Nothing is published for you.** Posting is always your own step.
+It won't draw a fake version of your product with AI, the screens are always real. It won't write a claim that isn't on your page or approved by you. It films your app from a local copy with made-up data, so no real customer shows up in it and nobody touches your live site. And it never posts the film anywhere, that part is yours.
 
 ## What you need
 
-| Needed | For |
-|---|---|
-| [Claude Code](https://claude.com/claude-code) | running the skill |
-| `ffmpeg`, Python 3.9 or newer, Node 22 | sound, checks and rendering |
-| [HyperFrames](https://github.com/heygen-com/hyperframes), or another tool that renders HTML to video | turning the film into MP4 |
-| Music and sound effects you may use | licensed, or generated for the film (you bring the account) |
+On a Mac with [Homebrew](https://brew.sh), one line covers most of it:
 
-On a Mac with [Homebrew](https://brew.sh), type `brew install ffmpeg node@22 python` in
-Terminal. Claude can guide you through the rest.
+```bash
+brew install ffmpeg node@22 python
+```
 
-Two more, depending on the film: Playwright with Chrome if Claude should capture your app (or
-supply screenshots yourself), and a Mac with `swiftc` for the check that reads the text in the
-frames. For a trailer's sound review, use a model that can hear audio, or listen yourself.
+You also need music you are allowed to use (read the licence, some forbid cutting the track). [HyperFrames](https://github.com/heygen-com/hyperframes) turns the film into a video file, and Claude downloads it when it first renders. If Claude is going to film your app for you it needs Playwright and Chrome, or you can hand it screenshots.
 
-## Guides
+One of the checks reads the words inside the frames, and that one only works on a Mac.
 
-**Start**
-- [Your first film, very simply](plugins/product-film/skills/product-film/references/first-film-for-beginners.md)
-- [The brief: a form to fill in, with examples](plugins/product-film/skills/product-film/references/brief-template.md)
-- [Recipes: the exact messages to type](plugins/product-film/skills/product-film/references/recipes.md)
-- [Walkthrough: the whole job, step by step](plugins/product-film/skills/product-film/references/walkthrough.md)
+## Read more
 
-**Make it better**
-- [Launch trailer](plugins/product-film/skills/product-film/references/launch-trailer.md) ·
-  [Story](plugins/product-film/skills/product-film/references/story.md) ·
-  [Styles](plugins/product-film/skills/product-film/references/styles.md) ·
-  [Music](plugins/product-film/skills/product-film/references/music.md) ·
-  [Words and claims](plugins/product-film/skills/product-film/references/copy-and-claims.md)
-- [Polish: when the checks pass but it still looks off](plugins/product-film/skills/product-film/references/polish-review.md)
-- [Every rule, and the failure behind it](plugins/product-film/skills/product-film/references/rules.md)
+If you have never made a video before, start with [your first launch film, explained very simply](plugins/product-film/skills/product-film/references/first-film-for-beginners.md). It assumes nothing!
 
-<details>
-<summary><b>More guides: changing a film, filming people, capturing your app</b></summary>
+[All the guides and scripts](docs/guides.md) · [What's new](CHANGELOG.md) · [A second film, for a design editor](media/example-designs-launch-720p.mp4) (60 s, the people in it are AI-generated photos from the product's own templates) · [All my Claude Code skills](https://www.sameerahmedkhan.com/claude-code-skills/)
 
-- [Change a film you already approved](plugins/product-film/skills/product-film/references/change-an-approved-film.md)
-- [Rework a film after the team's notes](plugins/product-film/skills/product-film/references/rework-after-feedback.md)
-- [Rebuild a teammate's cut with real product screens](plugins/product-film/skills/product-film/references/rebuild-on-a-teammates-cut.md)
-- [Edit footage of someone talking](plugins/product-film/skills/product-film/references/footage-edit.md)
-- [Put your product behind a speaker](plugins/product-film/skills/product-film/references/in-scene-motion.md)
-- [Capture your app safely](plugins/product-film/skills/product-film/references/capture.md)
-- [Capture a white-label or theme change](plugins/product-film/skills/product-film/references/rebrand-capture.md)
-- [Illustrations](plugins/product-film/skills/product-film/references/illustrations.md)
-- [Checks](plugins/product-film/skills/product-film/references/qa-gates.md)
-- [Pipeline, sandbox and tooling traps](plugins/product-film/skills/product-film/references/pipeline-ops.md)
+Issues and pull requests are welcome. Run `bash scripts/check.sh` first, and if you add a rule, tell us which failure it prevents.
 
-</details>
-
-<details>
-<summary><b>For developers: the scripts</b></summary>
-
-They live in `plugins/product-film/skills/product-film/scripts/`, and each explains itself
-at the top of the file. Claude runs them for you.
-
-| Script | Does |
-|---|---|
-| `music_map.py` | measures a track: tempo, beats, where it builds and drops |
-| `mix.py` | mixes music and sound effects and checks the result |
-| `stillness.py` | finds frozen stretches in a film |
-| `reading_rule.py` | checks a list of lines and times for reading speed |
-| `claims_gate.py` | checks the text in the film's HTML against the approved copy |
-| `ocr_gate.py` + `ocr.swift` | reads sampled frames to find required and forbidden text (macOS) |
-| `rename.py` | swaps demo names in a copy of your app's source |
-| `fetch.sh` | downloads assets safely (https only, allowed hosts, hashed) |
-| `render.sh` | renders with a timeout and clean shutdown |
-| `capture/harness.mjs` | captures real app screens with the browser's network access blocked |
-
-Checks that depend on a film's own layout (safe areas, empty containers, camera pushes) are
-described in the guides, and Claude writes them for your film. The film-specific pipelines
-behind the examples are not in this repo.
-
-</details>
-
-## Questions
-
-**Does it work without a finished product?** Yes, from design-file exports, clearly worded as
-a preview. [Recipe F](plugins/product-film/skills/product-film/references/recipes.md#recipe-f-pre-launch-nothing-to-run-yet).
-
-**How long does it take?** Hours of mostly unattended work for a trailer, about a day for a
-landing-page film. Most of your own time goes into watching and answering.
-
-**What if I do not like it?** Say so in your own words. That is how both example films got good.
-
-**Can I reuse the example films?** No. They are shown with permission, and their music, photos,
-brand and customer logos have their own owners. The kit itself is free to use.
-
-## Contributing
-
-Issues and pull requests are welcome. Run `bash scripts/check.sh` before pushing. A new rule
-must say which failure it prevents.
-
-## Licence
-
-[MIT](LICENSE) for the kit. The example films, their stills and the preview clip above, with
-the brand, footage, photos, music and customer logos in them, are not covered by it and may
-not be reused. Music, sounds and logos you add keep their own licences: read each one (some
-forbid cutting or remixing) and keep a record.
+The kit is [MIT](LICENSE). The example films and the clip at the top are not, [here is why](media/LICENSE.md).
