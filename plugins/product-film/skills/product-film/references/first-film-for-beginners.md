@@ -10,7 +10,8 @@ film for your own product by following the same steps.
 
 **Want something much shorter?** For a 20 second trailer about one new feature, read
 `launch-trailer.md`. The safety rules here still count, but the order is different: you watch a
-short sample first.
+short sample first. For a one minute video where a voice teaches one feature, read
+`how-to-video.md`.
 
 ## The big idea, in one picture
 

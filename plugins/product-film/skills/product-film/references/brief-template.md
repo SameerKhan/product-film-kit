@@ -49,7 +49,8 @@ PUBLISHING: <not until I say so>
 ```
 
 **Making a 20 second launch trailer for one feature?** Use the shorter form in
-`launch-trailer.md`, section 11, instead.
+`launch-trailer.md`, section 11, instead. **A how-to video with a narrator?** Use the one in
+`how-to-video.md`, section 8.
 
 ## What each field is for, with a good and a bad answer
 
