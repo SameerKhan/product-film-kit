@@ -1,10 +1,10 @@
 # The files in this folder are not MIT
 
-The MIT licence in this repo covers the kit. It does not cover the example films, their stills and posters, or
-`readme-demo.gif`, which is cut from another film of ours.
+The MIT licence in this repo covers the kit. It does not cover the example film, its stills and poster, or
+`readme-preview.gif`, which is cut from it.
 
-They were made for [Social Champ](https://www.socialchamp.com) and are shown here with permission, so you can see what
-the kit makes. The brand, product screens, photos and music in them belong to their owners. Please watch
-them and link to them, but don't reuse them or any part of them in your own work.
+It was made for [Social Champ](https://www.socialchamp.com) and is shown here with permission, so you can see what
+the kit makes. The brand, product screens, photos and music in it belong to their owners. Please watch
+it and link to it, but don't reuse it or any part of it in your own work.
 
-`readme-banner.png` and `readme-trailer-beats.png` are drawings made for this repo. They are MIT like the rest.
+`readme-banner.png`, `readme-kinds.png`, `readme-trailer-beats.png` and `readme-howto-beats.png` are drawings made for this repo. They are MIT like the rest.

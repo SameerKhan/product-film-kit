@@ -1,6 +1,6 @@
 ---
 name: product-film
-description: Make a fast, music-driven product launch film for a SaaS landing page (hero cut plus 1:1 and ad cut-downs), or a 20 second launch trailer for one feature, from real product footage, with every claim traceable to the page and every gate measured. Use when someone asks for a launch video, launch trailer, product demo trailer, feature announcement video, teaser, hero video, product film, or a video for a landing page, or says "make it hooking", "cut it to the music", or "use real app footage". Also covers short vertical cuts from someone speaking to camera, including recuts of an editor's finished video.
+description: Make a fast, music-driven product launch film for a SaaS landing page (hero cut plus 1:1 and ad cut-downs), a 20 second launch trailer for one feature, or a one minute narrated how-to video, from real product footage, with every claim traceable to the page and every gate measured. Use when someone asks for a launch video, launch trailer, product demo trailer, feature announcement video, teaser, how-to, tutorial, walkthrough or explainer video with a voiceover, hero video, product film, or a video for a landing page, or says "make it hooking", "cut it to the music", or "use real app footage". Also covers short vertical cuts from someone speaking to camera, including recuts of an editor's finished video.
 ---
 
 # Product film
@@ -14,6 +14,10 @@ failed without it.
 The film is built as code (HTML + GSAP rendered to MP4 with HyperFrames, or any
 deterministic HTML-to-video renderer), so every rule is checkable by a script,
 not just by taste.
+
+**Asked for a how-to, tutorial, walkthrough or any film with a narrator?** Follow
+`references/how-to-video.md` first. The voice is recorded before the picture, and it has its own
+rules for lines, voices, screens, reviews and licences.
 
 **Asked for a launch trailer, teaser, product demo trailer or announcement video of about 20
 seconds for one feature?** Follow `references/launch-trailer.md` first. It has its own order
@@ -43,7 +47,8 @@ claims, demo data, capture safety, review marks and publishing apply to every fi
    reading rule: `0.3 s x words + 0.9 s` on screen (0.4 s entrance + 0.5 s floor).
 8. **Real-app capture never touches production**: no test signups (they pollute
    the funnel metrics), a deny-by-default offline browser, and the app's own
-   demo data with fictional names that you have web-checked.
+   demo data with fictional names that you have web-checked. One exception, for a how-to and only
+   with the owner's yes: a named demo workspace (`references/how-to-video.md`, section 4).
 9. **No review marks on frames, ever.** Status such as "not approved" goes in chat and
    the ledger; a burned-in mark forces a re-render once it is approved.
 
@@ -114,9 +119,10 @@ their own cut and you want it on the real product?** Follow
 ## Files
 
 - `references/launch-trailer.md`: the 20 second feature trailer: one carried object, flat colour and huge type, a sound on every action, sample first, copy-ready briefs
+- `references/how-to-video.md`: the one minute narrated how-to: lines, choosing and checking a voice, real steps, timing to the words, two fresh reviews, the licence table
 - `references/first-film-for-beginners.md`: the whole job in very simple words, with a real launch film as the example
 - `references/brief-template.md`: the one message to write first (template, field guide, filled-in examples)
-- `references/recipes.md`: the exact messages to type, in order, for each kind of film and each kind of rework (recipes A to N)
+- `references/recipes.md`: the exact messages to type, in order, for each kind of film and each kind of rework (recipes A to O)
 - `references/walkthrough.md`: the whole job step by step from the owner's side, worked example prompts, troubleshooting
 - `references/rules.md`: every rule, with the failure that produced it
 - `references/music.md`: choosing, measuring and cutting to a track

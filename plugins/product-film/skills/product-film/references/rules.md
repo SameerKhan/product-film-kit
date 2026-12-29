@@ -203,6 +203,20 @@
 - **Design the tall version separately.** Cropped or reflowed, it scored lower every time.
 - **Test blind before calling a newer version better.** Two newer versions lost to the first.
 
+## How-to videos (`how-to-video.md`)
+- **Record the voice first and tie every scene to its words.** Films timed by hand had to be
+  rebuilt each time a line changed.
+- **Someone listens before the owner does.** A narrator with no expression passed every
+  scripted check.
+- **Plain, lively sentences before emotion tags.** Tags and extra commas made voices worse in
+  blind listening.
+- **Never draw the product.** Drawn screens taught button names and steps that no longer existed.
+- **What one screen shows agrees with the next**: rows, totals, dates, names, before and after.
+- **No licence row, no use**, for every sound, voice, photo, font and preset. A shared folder is
+  not a licence, and a free plan often leaves out company use.
+- **After a fix, both reviewers look again.** One of our three films still
+  had two must-fix faults in the second round.
+
 ## Operations
 - **Never keep a production in a temporary directory.** A reboot wiped one; recovery
   needed a transcript replay and every approval hash to prove it.

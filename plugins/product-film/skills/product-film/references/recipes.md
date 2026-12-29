@@ -18,6 +18,7 @@ film code for bugs before I sign off" instead.
 
 ```bash
 brew install ffmpeg node@22 python        # macOS; any package manager works elsewhere
+export PATH="$(brew --prefix node@22)/bin:$PATH"   # Homebrew does not switch node@22 on by itself
 cd <your project folder>
 claude                                     # start Claude Code
 ```
@@ -471,6 +472,27 @@ For announcing one feature on social feeds, in the app and on its page. Follow
 6. After you approve: "Give me both films, a cover for each, silent clips for the app and
    captions per channel. Do not post anything." Publishing is a separate approval.
 7. "List the rejected versions with sizes. I will say which to delete."
+
+## Recipe O. A one minute how-to video with a narrator
+
+For teaching one feature on a help page, a feature page or YouTube. Follow
+`references/how-to-video.md`; its section 8 has the full first message.
+
+1. "/product-film Make a how-to video for [feature]. It is for [who], who today has to [the
+   chore, as actions]. The offer is [words] with its limits [words]. Try the feature first in
+   [a local copy, or our demo workspace at this address]. Then show me the lines and the list
+   of steps, and stop." For a demo workspace, Claude opens a window and you sign in yourself.
+2. "The lines are right. Suggest three voices we may use in company videos, with the licence of
+   each, and let me hear the same two lines in all three."
+3. "Use [voice]. Record three takes of every line, check every word, and let a listener that
+   does not know which is which choose."
+4. "Fill the workspace with demo data so it looks good, then take every screen."
+5. "Build it on the word times and show me a still of every click."
+6. "Render it. A viewer and a listener who have never seen it check it, and check again after
+   you fix it. Then open it for me."
+7. "Show me the licence table." Every sound, voice, photo and font has a row.
+8. "Good. Now make the same kind of video for [next feature], with the same voice and look."
+   Publishing is a separate approval.
 
 ## Short replies that move things along
 

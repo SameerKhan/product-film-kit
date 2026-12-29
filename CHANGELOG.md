@@ -2,6 +2,21 @@
 
 Plugin versions live in `plugins/product-film/.claude-plugin/plugin.json`.
 
+## 1.11.0 (2026-12-29)
+
+- New `references/how-to-video.md`: a one minute how-to video with a narrator, from three
+  films that started as a teammate's drafts. It covers the lines, choosing a voice by ear,
+  why emotion tags and extra commas made voices worse, recording the voice first and tying
+  every scene to its words, real screens in a workspace made for filming, a fresh viewer
+  and a fresh listener who both check again after fixes, and a licence table for every
+  sound, voice, photo, font and preset.
+- A how-to may film an approved demo workspace on a test server; the network gate and rule 8 say how.
+- Recipe O, a how-to section in `rules.md`, and pointers from SKILL.md, the brief template
+  and the beginner's guide. `/product-film` now also answers to how-to, tutorial,
+  walkthrough and explainer.
+- README: a picture of the three kinds of video, a short message to copy for each, a drawn
+  how-to example, and one place for every command, including how to update and remove the kit.
+
 ## 1.10.0 (2026-12-23)
 
 - New `references/launch-trailer.md`: a 20 second trailer for one feature, from a 22 second
