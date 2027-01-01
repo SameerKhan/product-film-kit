@@ -2,6 +2,14 @@
 
 Plugin versions live in `plugins/product-film/.claude-plugin/plugin.json`.
 
+## 1.12.0 (2027-01-01)
+
+- New `references/find-the-idea.md`, for when there is a product but no idea yet: whether it should
+  be a film at all, one line for the customer's problem, eight ways into an idea, and when to throw
+  one out. It ends with a message to copy.
+- README: the example film comes first, the kit can be installed with `npx skills add`, and the long
+  messages moved to `docs/messages.md`.
+
 ## 1.11.0 (2026-12-29)
 
 - New `references/how-to-video.md`: a one minute how-to video with a narrator, from three

@@ -22,6 +22,21 @@ editing skills.
   <img src="media/readme-kinds.png" alt="Three made-up examples. Launch trailer, about 20 seconds: huge words that say a feature is here. How-to video, about one minute: a voice and real steps that teach it. Landing page film, about 50 seconds: a problem, then your product." width="100%">
 </p>
 
+## Watch a film it made
+
+<p align="center">
+  <img src="media/readme-preview.gif" alt="A few seconds of a launch film made with the kit: a design editor opens from a post, a croissant advert is edited, and a caption becomes three designs." width="720">
+</p>
+
+[![Moments from the design editor film](media/example-designs-launch-storyboard.jpg)](media/example-designs-launch-720p.mp4)
+
+**[Design editor launch](media/example-designs-launch-720p.mp4)** (60 s). A new feature shown through real posts made in it.
+
+It was made for [Social Champ](https://www.socialchamp.com). The product screens are real,
+with demo data. The people are AI-generated photos from the product's own templates and the
+names are made up. Another film went through twelve versions before it was right, and that story is in the
+[case study](plugins/product-film/skills/product-film/references/case-study.md).
+
 ## Start in four steps
 
 You need [Claude Code](https://claude.com/claude-code) and [a few free tools](#what-you-need).
@@ -42,6 +57,19 @@ claude
 /plugin install product-film@product-film-kit
 ```
 
+<details>
+<summary>Or install it with one line in Terminal, before you type <code>claude</code></summary>
+
+<br>
+
+```bash
+npx skills add SameerKhan/product-film-kit -g -a claude-code
+```
+
+It needs Node 22.20 or newer. Pick one way, not both, or you will have the skill twice.
+
+</details>
+
 **3. Say what you want.** Copy one of these and change the parts in brackets.
 
 ```text
@@ -56,10 +84,16 @@ claude
 /product-film Make a 50 second film for [your page URL]. Our buyers are [who].
 ```
 
+No idea yet? Then say that, and it brings three:
+
+```text
+/product-film I have no idea yet. Tell me if [feature] should be a film at all, then bring three ideas.
+```
+
 If `/product-film` is not found, or something else answers, type `/reload-plugins`, then try `/product-film:product-film`.
 
 Claude asks for anything that is missing. For a better first try, use a
-[full message](#full-messages-to-copy).
+[full message](docs/messages.md).
 
 **4. Watch and answer.** You see a plan first, then stills or a short sample, then the film. Say
 what you feel in your own words: "too fast", or "the voice sounds bored". When it is right,
@@ -73,6 +107,7 @@ reply **"Approved."** Claude does not post it anywhere.
 
 | You want | Length | Tell Claude to follow |
 |---|---|---|
+| **An idea first**, or to know if a film is worth making | no film yet | [Find the idea](plugins/product-film/skills/product-film/references/find-the-idea.md) |
 | **To announce one new feature** on social, in your app and on its page | about 20 s | [Launch trailer](plugins/product-film/skills/product-film/references/launch-trailer.md) |
 | **To teach one feature**, with a voice and real steps | about 1 min | [How-to video](plugins/product-film/skills/product-film/references/how-to-video.md) |
 | **A film for your landing page** that shows buyers their problem being solved | 45 to 60 s | [Recipe A](plugins/product-film/skills/product-film/references/recipes.md#recipe-a-problem-led-landing-page-hero-about-50-s) |
@@ -111,58 +146,7 @@ just talk.
 | Turn it off, or on again | `claude plugin disable product-film@product-film-kit`<br>`claude plugin enable product-film@product-film-kit` |
 | Remove it | `claude plugin uninstall product-film@product-film-kit` |
 
-### Full messages to copy
-
-<details>
-<summary><b>Launch trailer</b>, about 20 seconds</summary>
-
-```text
-/product-film Make a launch trailer.
-PAGE: [link to the feature's page, or the lines you may use]
-ONE SENTENCE: [late invoices get a reminder without you writing it]
-WHY THEY WOULD WANT IT: [no more chasing clients]
-SCREENS: [folder with screenshots, or how to start the app with made-up data]
-OFFER AND LIMITS: [free for your first 5 clients]
-BUTTON: [Start free, example.com]
-NEVER SAY: [guaranteed, always]
-LOOK: white and [brand colour], [your website font], logo at [file]
-FORMATS: wide and tall
-Show me the scenes and their timing. Then build only the first 8 to 9 seconds, with
-sound, in both formats, and stop.
-```
-
-</details>
-
-<details>
-<summary><b>How-to video</b>, about one minute, with a narrator</summary>
-
-```text
-/product-film Make a how-to video.
-FEATURE: [name, and its help page or feature page]
-WHO IT IS FOR: [one job title]
-THE CHORE IT ENDS: [find it, copy it, send it again, every week]
-THE RESULT: [what they can see afterwards]
-OFFER AND LIMITS: [free for your first 5 clients]
-APP: [address of a demo workspace; I will sign in myself]
-VOICE: suggest three we may use in company videos, and let me hear the same two lines in each
-LOOK: [brand colour], [your website font], logo at [file]
-First show me the lines and the list of steps, and stop.
-```
-
-</details>
-
-<details>
-<summary><b>Landing page film</b>, about 50 seconds</summary>
-
-```text
-/product-film Make a 50 second film for [your page URL].
-Our buyers are [who]. Their problems are [1], [2] and [3].
-Show each problem, then our real app solving it. Landscape and square.
-```
-
-</details>
-
-More, for every kind of film and every kind of change: [the recipes](plugins/product-film/skills/product-film/references/recipes.md).
+Longer messages, with a line for everything Claude needs: **[messages to copy](docs/messages.md)**.
 
 ## How a 20 second trailer works
 
@@ -197,21 +181,6 @@ What we learned making three of them:
 - **Check the licence of every sound, voice and photo.** "It was in a shared folder" is not one.
 
 [Read the full method, with a licence table to copy](plugins/product-film/skills/product-film/references/how-to-video.md).
-
-## Watch a film it made
-
-<p align="center">
-  <img src="media/readme-preview.gif" alt="A few seconds of a launch film made with the kit: a design editor opens from a post, a croissant advert is edited, and a caption becomes three designs." width="720">
-</p>
-
-[![Moments from the design editor film](media/example-designs-launch-storyboard.jpg)](media/example-designs-launch-720p.mp4)
-
-**[Design editor launch](media/example-designs-launch-720p.mp4)** (60 s). A new feature shown through real posts made in it.
-
-It was made for [Social Champ](https://www.socialchamp.com). The product screens are real,
-with demo data. The people are AI-generated photos from the product's own templates and the
-names are made up. Another film went through twelve versions before it was right, and that story is in the
-[case study](plugins/product-film/skills/product-film/references/case-study.md).
 
 ## Who does what
 

@@ -25,12 +25,16 @@ of work (a short sample with sound before anything else), look, motion and sound
 where it differs from the rules and phases below, it wins. The rules about real screens,
 claims, demo data, capture safety, review marks and publishing apply to every film.
 
+**No idea yet, or only "make us a video"?** Follow `references/find-the-idea.md` first. It asks if a
+film is the right thing to make, then brings three ideas and stops for the owner's choice.
+
 ## The non-negotiables (read `references/rules.md` for the full list)
 
 1. **Never AI-generate product UI.** Product screens come from the real app or
    from design-file exports. AI is fine for illustrations and icons (see
    `references/illustrations.md`).
-2. **Brand and product on screen from frame 0.** The payoff lands by about 2 s.
+2. **Brand and product on screen from frame 0.** The payoff lands by about 2 s. One exception: a
+   feed film whose late reveal the owner chose in `references/find-the-idea.md`.
 3. **The music decides the structure.** Measure the track (bars, energy, lifts,
    breakdowns) before writing the storyboard. Big story turns sit on measured
    lifts. The ending must not sit in a breakdown.
@@ -118,6 +122,7 @@ their own cut and you want it on the real product?** Follow
 
 ## Files
 
+- `references/find-the-idea.md`: before the brief: whether to make a film at all, the tension line, three ideas from different directions, and what to throw out
 - `references/launch-trailer.md`: the 20 second feature trailer: one carried object, flat colour and huge type, a sound on every action, sample first, copy-ready briefs
 - `references/how-to-video.md`: the one minute narrated how-to: lines, choosing and checking a voice, real steps, timing to the words, two fresh reviews, the licence table
 - `references/first-film-for-beginners.md`: the whole job in very simple words, with a real launch film as the example
